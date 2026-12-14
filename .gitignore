@@ -11,7 +11,6 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-
 # environment variables
 .env
 .env.production
@@ -24,11 +23,10 @@ pnpm-lock.yaml
 .astro.idea/
 .idea/
 
-# Astro cache
+# Caches
 .astro/
-
-# Partner data cache
 .cache/
+.metadata/
 
 # Personal AI agent instructions and settings
 CLAUDE.local.md
