@@ -17,7 +17,7 @@ import Callout from '~/components/ui/Callout.astro';
 
 Mage-OS 4.1.0 is built on the same **Magento Open Source 2.4.9** base as 4.0.0, with no change to PHP support.
 
-### Security
+## Security
 
 <Callout type="warning" title="Upgrade RMA if you accept return attachments">
 
@@ -28,7 +28,7 @@ Mage-OS 4.1.0 is built on the same **Magento Open Source 2.4.9** base as 4.0.0, 
 - **The admin session ID is regenerated before the authenticated user is stored in the session.** `Backend\Model\Auth::login()` stored the user before `regenerateId()` ran, and `session_regenerate_id()` writes the current data under the old ID before switching, so the pre-login session ID stayed authenticated. ([#426](https://github.com/mage-os/mageos-magento2/pull/426)) by [@lbajsarowicz](https://github.com/lbajsarowicz)
 - **`#[\SensitiveParameter]` survives code generation.** PHP only redacts a parameter in the frame that declares the attribute, and the generators rebuilt method signatures without it, so secrets still appeared in `Interceptor` and plugin-chain frames. Interceptors, proxies, the profiler logger and the compiled output of `setup:di:compile` now carry the attribute through. ([#418](https://github.com/mage-os/mageos-magento2/pull/418)) by [@lbajsarowicz](https://github.com/lbajsarowicz)
 
-### Other fixes
+## Other fixes
 
 - **Full-page cache is read back for cookieless requests on non-default websites.** With `MAGE_RUN_TYPE=website` or `group`, the current store was compared against the default store view of the default website, so every store outside it added a `store` value to the vary string and no request without an `X-Magento-Vary` cookie could hit. First page views, crawlers, monitoring and cache warmers were all a MISS, and with Varnish they were UNCACHEABLE. ([#410](https://github.com/mage-os/mageos-magento2/pull/410)) by [@DmitryFurs](https://github.com/DmitryFurs)
 - **Configurable product rendering no longer fails with `Call to a member function getAttributeCode() on array`.** The used-products cache serialised a child's internal attribute-object cache to JSON, so it came back as an array. `_cache_instance_product_set_attributes` is now left out when saving and discarded when reading, which also recovers payloads already written without a cache flush. ([#416](https://github.com/mage-os/mageos-magento2/pull/416)) by [@pjw345](https://github.com/pjw345)
@@ -52,7 +52,7 @@ Mage-OS 4.1.0 is built on the same **Magento Open Source 2.4.9** base as 4.0.0, 
 - **Gift cards and other linked products are no longer reported as not salable.** The stock indexer now uses grouped links only when finding sibling products. ([mageos-inventory#20](https://github.com/mage-os/mageos-inventory/pull/20)) by [@shaughnlgh](https://github.com/shaughnlgh)
 - **The minimal edition can complete checkout again.** `mage-os/product-minimal-edition` did not require `laminas/laminas-view`, which `laminas/laminas-i18n` only suggests, so `Magento\Framework\Translate\AbstractAdapter` could not load its parent class and quote address validation returned HTTP 500 with `Class "Laminas\View\Helper\AbstractHelper" not found`. Reported against 4.0.0 by [@vseager](https://github.com/vseager). ([generate-mirror-repo-js#388](https://github.com/mage-os/generate-mirror-repo-js/pull/388)) by [@rhoerr](https://github.com/rhoerr)
 
-### Bundled add-on updates
+## Bundled add-on updates
 
 - **`mage-os/module-rma` 2.5.1 → 2.6.1.** Carries the attachment fix above. It also adds extension points: an `rma_email_send_before` event for customising RMA emails, RMA creation exposed as a service contract through `RmaManagementInterface`, extension points on the create-request forms, and store view values for `is_active` and `sort_order` on the lookups.
 - **`mage-os/module-automatic-translation` 2.4.0 → 2.4.2.** Replaces the abandoned DeepL Composer package and deletes legacy translation config rows after migration.
@@ -69,19 +69,19 @@ composer remove deeplcom/deepl-php --no-update
 
 </Callout>
 
-### Our foundation
+## Our foundation
 
 For details on the upstream release, see the [Magento Open Source 2.4.9 release notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/magento-open-source/2-4-9).
 
 Additionally, [as per our release policy](https://mage-os.org/product/releases/), Mage-OS 4.0.0 reaches end of life with this release.
 
-### Thanks to everyone who shipped this one
+## Thanks to everyone who shipped this one
 
 [@DavidLambauer](https://github.com/DavidLambauer), [@lbajsarowicz](https://github.com/lbajsarowicz), [@pingiun](https://github.com/pingiun), [@max-dernovyi](https://github.com/max-dernovyi), [@officialasishkumar](https://github.com/officialasishkumar), [@DmitryFurs](https://github.com/DmitryFurs), [@pjw345](https://github.com/pjw345), [@RaphaelFakhri](https://github.com/RaphaelFakhri), [@rbouma](https://github.com/rbouma), [@bardrop](https://github.com/bardrop), [@mvscheidt](https://github.com/mvscheidt), [@jeanmarcos-dev](https://github.com/jeanmarcos-dev), [@shaughnlgh](https://github.com/shaughnlgh), [@Bashev](https://github.com/Bashev), [@rhoerr](https://github.com/rhoerr), [@marcelmtz](https://github.com/marcelmtz), [@sebfie](https://github.com/sebfie), [@engcom-Charlie](https://github.com/engcom-Charlie) and [@veloraven](https://github.com/veloraven).
 
-### How to upgrade
+## How to upgrade
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 Use `composer require-commerce`. It also updates the Composer plugins your root `composer.json` pins to the old release. A plain `composer require` stops with a conflict on `mage-os/composer-dependency-version-audit-plugin`.
 
@@ -91,13 +91,13 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### New installations
+### New installations
 
 ```bash
 composer create-project --repository-url=https://repo.mage-os.org/ mage-os/project-community-edition:4.1.0 my-store
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

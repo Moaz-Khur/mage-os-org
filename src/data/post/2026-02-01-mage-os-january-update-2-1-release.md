@@ -8,21 +8,21 @@ excerpt: "The Mage-OS community will host a live, fully online hackathon on Febr
 image: "~/assets/images/blog/2026/mageos_blog_jan-2025-update.jpg"
 ---
 
-### Hackathon
+## Hackathon
 
 The Mage-OS community will host a **live, fully online hackathon on February 13**, bringing developers from around the world together to collaborate in real time. The event is open to everyone, from long-time Mage-OS contributors to newcomers who are eager to help improve the ecosystem. Participants are encouraged to bring their own ideas, challenges, or improvements they would like to work on, with the agenda shaped organically by the community throughout the day. The hackathon is designed to be flexible and inclusive, allowing contributors to join at any time and collaborate globally via Discord. This is an opportunity to build together, share knowledge, and actively help shape the future of Mage-OS.
 
-### Mage-OS Progress and the 2.1.0 Release
+## Mage-OS Progress and the 2.1.0 Release
 
 The past month marked an important milestone for the Mage-OS project with the official release of **Mage-OS Distribution 2.1.0**. Alongside the release itself, the community delivered meaningful improvements across stability, performance, tooling, and long-term platform direction.
 
-### Mage-OS 2.1.0 Released
+## Mage-OS 2.1.0 Released
 
 Mage-OS 2.1.0 is now available and represents the most polished and robust Mage-OS release to date. The distribution continues to build on a foundation of proven, well-supported technologies, including PHP 8.3 and 8.4, Composer 2.9, OpenSearch 3.x (or Elasticsearch 8), MySQL 8.4, MariaDB 11.x, Redis/Valkey, RabbitMQ, and Varnish.
 
 This release focuses on real-world reliability and developer confidence, with fixes that address long-standing pain points in production environments.
 
-### Bug Fixes and Stability Improvements
+## Bug Fixes and Stability Improvements
 
 Several notable issues were resolved in this release:
 
@@ -38,7 +38,7 @@ Several notable issues were resolved in this release:
 
 In addition, the **Mage-OS Page Builder Widgets** module was updated to version **1.3.3**, fixing hidden modal labels and resolving issues with virtual types used as widget block classes.
 
-### New Developer and Operations Features
+## New Developer and Operations Features
 
 Mage-OS 2.1.0 introduces new CLI tooling aimed at safer, zero-downtime deployments:
 
@@ -50,7 +50,7 @@ Mage-OS 2.1.0 introduces new CLI tooling aimed at safer, zero-downtime deploymen
 
 These tools are especially valuable for teams running blue-green or rolling deployment strategies.
 
-### Expanded Database Compatibility
+## Expanded Database Compatibility
 
 Database support was expanded to better reflect real-world hosting environments:
 
@@ -60,7 +60,7 @@ Database support was expanded to better reflect real-world hosting environments:
 
 This broader compatibility reduces friction during upgrades and gives operators more flexibility when choosing infrastructure.
 
-### Ecosystem and Infrastructure Progress
+## Ecosystem and Infrastructure Progress
 
 Beyond the core release, work continued on improving Mage-OS infrastructure and future direction:
 
@@ -74,21 +74,21 @@ Beyond the core release, work continued on improving Mage-OS infrastructure and 
 
 - New community tools and experiments were shared, including devcontainer-based local development setups and testing strategies using Playwright.
 
-### Community Contributions
+## Community Contributions
 
 Mage-OS 2.1.0 was made possible by contributions from across the community, including work on core fixes, tooling, documentation, and extensions. The release reflects ongoing collaboration between maintainers, contributors, and users who continue to shape the platform in the open.
 
-### Looking Ahead
+## Looking Ahead
 
 With Mage-OS 2.1.0 now live, attention is already shifting toward future goals, including preparation for Mage-OS 3.0 alongside Magento 2.4.9, PHP 8.5 compatibility, continued work on a minimal distribution, and further improvements to testing and developer experience.
 
 As always, feedback, testing, and contributions are welcome. Join the discussion on GitHub or Discord and help guide the next phase of Mage-OS development.
 
-### Powered by Strong Partnerships
+## Powered by Strong Partnerships
 
 We are proud to collaborate with industry leaders who believe in open source and help accelerate the Mage-OS ecosystem.
 
-#### Gold Partners
+### Gold Partners
 
 <div class="not-prose" style="max-width: 140px;">
 
@@ -96,7 +96,7 @@ We are proud to collaborate with industry leaders who believe in open source and
 
 </div>
 
-#### Silver Partners
+### Silver Partners
 
 <div class="not-prose" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; align-items: center;">
 
@@ -126,7 +126,7 @@ We are proud to collaborate with industry leaders who believe in open source and
 
 </div>
 
-#### Bronze Partners
+### Bronze Partners
 
 <div class="not-prose" style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; align-items: center;">
 

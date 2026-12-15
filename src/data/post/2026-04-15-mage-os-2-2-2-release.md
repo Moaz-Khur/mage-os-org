@@ -13,7 +13,7 @@ author: mage-os-team
 
 Note that it is no longer possible to install the previous version due to a security advisory on `webonyx/graphql-php`. This update allows the latest versions of that package to fix it.
 
-### What's changed
+## What's changed
 
 - **GraphQL dependency constraint refined**
   Updated `webonyx/graphql-php` constraint from `<15.31.0` to `!=15.31.0 !=15.31.1`, allowing future 15.31.2+ releases while continuing to block the two known-broken versions. ([#218](https://github.com/mage-os/mageos-magento2/pull/218)) by [@rhoerr](https://github.com/rhoerr)
@@ -26,11 +26,11 @@ Note that it is no longer possible to install the previous version due to a secu
 - **Inventory Reservations Grid: admin OutOfRangeException fixed**
   Added `Magento_InventoryAdminUi` to the module sequence to resolve an `OutOfRangeException` in the admin panel. ([#16](https://github.com/mage-os/module-inventory-reservations-grid/pull/16)) by [@proxiblue](https://github.com/proxiblue)
 
-### Our foundation
+## Our foundation
 
 Mage-OS 2.2.2 is built on **Magento Open Source 2.4.8-p4**, the same upstream base as 2.2.0 and 2.2.1. For details on upstream changes, see the [Magento Open Source 2.4.8 release notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/magento-open-source/2-4-8) and [2.4.8 security patch notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/security-patches/2-4-8-patches#p4).
 
-### Thanks to everyone who contributed!
+## Thanks to everyone who contributed!
 
 This release was made possible by:
 
@@ -40,22 +40,22 @@ This release was made possible by:
 - [@proxiblue](https://github.com/proxiblue) (Lucas van Staden) — Inventory Reservations Grid fix
 - [@rhoerr](https://github.com/rhoerr) (Ryan Hoerr) — GraphQL constraint update and Page Builder cleanup
 
-### Want to participate?
+## Want to participate?
 
 Mage-OS is a community-driven project, and we welcome contributions of all kinds. Whether you're fixing bugs, adding features, improving documentation, or helping with testing, your contributions make a difference.
 
 - [Mage-OS GitHub](https://github.com/mage-os)
 - [Mage-OS Discord](/discord-channel)
 
-### Installation
+## Installation
 
-#### New installations
+### New installations
 
 ```bash
 composer create-project --repository-url=https://repo.mage-os.org/ mage-os/project-community-edition=2.2.2 <install-directory-name>
 ```
 
-#### Upgrading from Mage-OS 2.2.x
+### Upgrading from Mage-OS 2.2.x
 
 ```bash
 composer require mage-os/product-community-edition=2.2.2 --no-update
@@ -63,7 +63,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 ```bash
 composer require mage-os/product-community-edition=^2.2 --no-update
@@ -71,7 +71,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

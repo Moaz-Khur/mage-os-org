@@ -13,9 +13,9 @@ author: mage-os-team
 
 It ports Adobe's isolated security patch `249-2026-07-001` to source, and fixes a lower-severity issue in the interactive installer that could leave service credentials in a world-readable backup file. It is built on the same **Magento Open Source 2.4.9** base as 3.1.0, with no dependency additions or removals and no change to PHP support, so it remains a drop-in upgrade from 3.1.x.
 
-### Security
+## Security
 
-#### Adobe isolated security patch 249-2026-07-001
+### Adobe isolated security patch 249-2026-07-001
 
 Adobe distributes isolated patches out-of-band, separately from the quarterly release train — the content is not published to any Magento git tag or Composer package. Mage-OS 3.2.0 ports the patch to source, so you receive it by upgrading rather than by applying a patch file by hand.
 
@@ -34,7 +34,7 @@ For more details, see Adobe's security bulletin APSB26-73: https://helpx.adobe.c
 
 Adobe's patch also ships a `vendor/bin/patch-status` tool, which reports installed-patch state to Adobe's registry using `repo.magento.com` credentials. **This tool is deliberately not included in Mage-OS**, because we distribute all security fixes as updates. If you diff Mage-OS against Adobe's patch and notice the file missing, this is why.
 
-#### Interactive installer wrote a world-readable env.php backup
+### Interactive installer wrote a world-readable env.php backup
 
 When the **interactive installer** was re-run over an existing installation, it backed up `app/etc/env.php` to a world-readable file without a `.php` extension, potentially exposing service credentials. The backup is now written with owner-only (`0600`) permissions and keeps a `.php` extension, so it cannot be served as raw plaintext.
 
@@ -42,7 +42,7 @@ This affects only the interactive installer's resume path, not `bin/magento setu
 
 This was reported to us by Volker Dusch ([@edorian](https://github.com/edorian)) via the [PHP Ecosystem Security Team](https://thephp.foundation/blog/2026/05/18/announcing-ecosystem-security-team/) at The PHP Foundation, and fixed by [@marcelmtz](https://github.com/marcelmtz). See [GHSA-rcp4-m32j-8fhj](https://github.com/mage-os/mageos-magento2/security/advisories/GHSA-rcp4-m32j-8fhj) (CWE-276).
 
-### Other fixes
+## Other fixes
 
 - **Multi-store URL cache collision**
   The URL cache key now includes the scope ID, preventing URLs from colliding across stores. ([#271](https://github.com/mage-os/mageos-magento2/pull/271)) by [@ddevallan](https://github.com/ddevallan)
@@ -55,7 +55,7 @@ This was reported to us by Volker Dusch ([@edorian](https://github.com/edorian))
 
 - **Integration tests** now support a Unix-socket `db-host`. ([#285](https://github.com/mage-os/mageos-magento2/pull/285)) by [@pingiun](https://github.com/pingiun)
 
-### Bundled add-on updates
+## Bundled add-on updates
 
 - **RMA module updated to 2.4.0**
   Adds an `rma_commit_after` event and refines RMA email dispatch logic ([#43](https://github.com/mage-os/module-rma/pull/43)); guest-form RMAs are now linked to the customer when the order has one, RMA lookup labels are localized in the resolver and emails, and a `TypeError` in the RMA repositories' `getList()` caused by untyped SearchResults is fixed ([#44](https://github.com/mage-os/module-rma/pull/44)). by [@yuriy-boyko](https://github.com/yuriy-boyko) and [@orilupo](https://github.com/orilupo), reviewed by [@SamueleMartini](https://github.com/SamueleMartini)
@@ -67,7 +67,7 @@ This was reported to us by Volker Dusch ([@edorian](https://github.com/edorian))
 
 - **PCI 4 Compatibility updated to 1.4.2**
 
-### Our foundation
+## Our foundation
 
 Mage-OS 3.2.0 is built on **Magento Open Source 2.4.9**, the same upstream base as 3.1.0 and 3.0.0. For details on the upstream release, see the [Magento Open Source 2.4.9 release notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/magento-open-source/2-4-9).
 
@@ -75,7 +75,7 @@ Composer **2.10.2** is now the certified version for Mage-OS 3.2.0 (previously 2
 
 Mage-OS 3.1.0 reaches end of life with this release.
 
-### Thanks to everyone who contributed!
+## Thanks to everyone who contributed!
 
 This release was made possible by:
 
@@ -90,22 +90,22 @@ This release was made possible by:
 
 And thanks to [Swissup Labs](https://github.com/swissup) for the bundled Ignition developer tool.
 
-### Want to participate?
+## Want to participate?
 
 Mage-OS is a community-driven project, and we welcome contributions of all kinds. Whether you're fixing bugs, adding features, improving documentation, or helping with testing, your contributions make a difference.
 
 - [Mage-OS GitHub](https://github.com/mage-os)
 - [Mage-OS Discord](/discord-channel)
 
-### Installation
+## Installation
 
-#### New installations
+### New installations
 
 ```bash
 composer create-project --repository-url=https://repo.mage-os.org/ mage-os/project-community-edition=3.2.0 <install-directory-name>
 ```
 
-#### Upgrading from Mage-OS 3.1.x
+### Upgrading from Mage-OS 3.1.x
 
 ```bash
 composer require mage-os/product-community-edition=3.2.0 --no-update
@@ -113,7 +113,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 ```bash
 composer require mage-os/product-community-edition=^3.2 --no-update
@@ -121,7 +121,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

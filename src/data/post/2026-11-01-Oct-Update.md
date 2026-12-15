@@ -9,13 +9,11 @@ imageAlt: ''
 author: mage-os-team
 ---
 
-# Mage-OS Monthly Update 
-
 October was a busy month for the Mage-OS community. We released an important security update, explored new AI possibilities, made progress towards Mage-OS 4.0, and, of course, had our fair share of spooky moments in the PHP ecosystem.
 
 Here's a look at what happened this month.
 
-### Mage-OS 3.6.0 – Security Release
+## Mage-OS 3.6.0 – Security Release
 
 On October 14, we released **Mage-OS 3.6.0**, an important security release based on Adobe's October isolated patch (APSB26-153).
 
@@ -25,7 +23,7 @@ All Mage-OS 3.x installations should upgrade to this release.
 
 Read more about the release and its security fixes in our [release announcement](https://mage-os.org/releases/2026-10-14-mage-os-3-6-0-release/).
 
-### Mage-OS 4.0 is getting closer
+## Mage-OS 4.0 is getting closer
 
 Preparations for Mage-OS 4.0 are in full swing.
 
@@ -38,7 +36,7 @@ The community is working on several improvements and integrations, including:
 
 We're also bundling **Mago** with Mage-OS 4.0. More on that below.
 
-### Meet Mago – your new admin assistant
+## Meet Mago – your new admin assistant
 
 Mago was introduced at Meet Magento and presented to the Mage-OS community during our technical meeting.
 
@@ -48,11 +46,11 @@ There is also exciting work happening around MCP integration through an addition
 
 You can find Mago on [GitHub](https://github.com/mago-assistant/mago).
 
-### More AI developments
+## More AI developments
 
 The Mage-OS AI Base module continues to evolve. Version [1.1.0](https://github.com/mage-os-lab/module-ai-base/releases/tag/v1.1.0) was released this month, bringing further development to AI capabilities within the Magento ecosystem.
 
-### Security: October brought some scares
+## Security: October brought some scares
 
 Let's be honest, PHP brought some unexpected Halloween surprises this month.
 
@@ -64,7 +62,7 @@ Security work isn't always the most exciting part of open source, but it's certa
 
 Fortunately, not every Halloween story needs a horror ending.
 
-### Long-Term Support is taking shape
+## Long-Term Support is taking shape
 
 Work on the Mage-OS LTS release process is progressing.
 
@@ -74,7 +72,7 @@ The next steps include merging the remaining pull requests, documenting the proc
 
 More details will follow as the process matures.
 
-### Join the Mage-OS community
+## Join the Mage-OS community
 
 Want to get involved, follow development, or help shape what's coming next?
 
@@ -88,11 +86,11 @@ Our next marketing meeting takes place on **November 3**. If you're interested i
 That's October wrapped up. Here's to fewer security nightmares, more open-source innovation, and an exciting November.
 
 
-### Powered by Strong Partnerships
+## Powered by Strong Partnerships
 
 We are proud to collaborate with industry leaders who believe in open source and help accelerate the Mage-OS ecosystem.
 
-#### Silver Partners
+### Silver Partners
 
 <div class="not-prose" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; align-items: center;">
 
@@ -122,7 +120,7 @@ We are proud to collaborate with industry leaders who believe in open source and
 
 </div>
 
-#### Bronze Partners
+### Bronze Partners
 
 <div class="not-prose" style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.5rem; align-items: center;">
 

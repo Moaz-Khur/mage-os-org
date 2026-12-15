@@ -13,9 +13,9 @@ author: mage-os-team
 
 It fixes a critical remote code execution vulnerability in the bundled PageBuilder template import/export module, and ships a substantial round of PHP 8.5 compatibility work — several fixes of which are still waiting on review upstream. It is built on the same **Magento Open Source 2.4.9** base as 3.2.0, with no dependency additions or removals and no change to PHP support, so it remains a drop-in upgrade from 3.2.x.
 
-### Security
+## Security
 
-#### Remote code execution via PageBuilder template import
+### Remote code execution via PageBuilder template import
 
 The security issues in this release are isolated to the `mage-os/module-page-builder-template-import-export` package. Exploitation requires admin access to the Page Builder import/export features, but is critical for anyone that has that access.
 
@@ -38,7 +38,7 @@ Severity is **critical** (CWE-434, CWE-22). See [GHSA-hrj3-88v2-6wjx](https://gi
 
 This was reported to us by Volker Dusch ([@edorian](https://github.com/edorian)), Ecosystem AI Security Engineer in Residence at [The PHP Foundation](https://thephp.foundation/blog/2026/05/18/announcing-ecosystem-security-team/), as part of its Ecosystem Security efforts — funded by an Alpha-Omega grant and managed together with the OpenSSF. The report arrived with a standalone reproducer and a verified patch, which made turning the fix around quick. We're glad to be part of this work: a safer PHP ecosystem benefits everyone building on it.
 
-### PHP 8.5 compatibility
+## PHP 8.5 compatibility
 
 Four of the fixes below come from pull requests that are **still open against magento/magento2**. We have cherry-picked them so Mage-OS users get them now rather than waiting on upstream review. Original authorship is preserved on every commit.
 
@@ -56,14 +56,14 @@ Four of the fixes below come from pull requests that are **still open against ma
 
 - **Null element ID in form rendering.** ([#310](https://github.com/mage-os/mageos-magento2/pull/310)) by [@rhoerr](https://github.com/rhoerr)
 
-### Cache and Redis
+## Cache and Redis
 
 - **Redis cache tag-bookkeeping leak**
   Tag sets in the Symfony-based cache adapter accumulated stale members that were never reclaimed, growing unbounded over time. Tag sets are now swept on invalidation, garbage collection runs against a time budget, and existence checks are batched through pipelined `EXISTS`. ([#298](https://github.com/mage-os/mageos-magento2/pull/298)) by [@rhoerr](https://github.com/rhoerr)
 
 - **Redis unix socket connections** now work correctly. ([#294](https://github.com/mage-os/mageos-magento2/pull/294)) by [@rhoerr](https://github.com/rhoerr)
 
-### Other fixes
+## Other fixes
 
 - **`setup:di:compile` truncated plugin lists** for every area except the first, producing incomplete compiled interception configuration. ([#301](https://github.com/mage-os/mageos-magento2/pull/301)) by [@paales](https://github.com/paales)
 
@@ -75,7 +75,7 @@ Four of the fixes below come from pull requests that are **still open against ma
 
 - **Review structured data** now emits the review author as a `schema.org/Person` object rather than a bare string. ([#296](https://github.com/mage-os/mageos-magento2/pull/296)) by [@TuVanDev](https://github.com/TuVanDev)
 
-### Bundled add-on updates
+## Bundled add-on updates
 
 - **PageBuilder Template Import/Export updated to 1.9.0** — the security fix described above.
 
@@ -87,7 +87,7 @@ Four of the fixes below come from pull requests that are **still open against ma
 
 - **Ignition for Magento updated to 1.3.2**
 
-### Upgrade notes
+## Upgrade notes
 
 **PageBuilder template import is stricter.** The security fix changes behaviour in three ways:
 
@@ -97,7 +97,7 @@ Four of the fixes below come from pull requests that are **still open against ma
 
 **Redis cache bookkeeping changed.** No action is required, but if you run Redis cache with a large tag set, expect garbage collection activity as stale members are swept for the first time.
 
-### Our foundation
+## Our foundation
 
 Mage-OS 3.3.0 is built on **Magento Open Source 2.4.9**, the same upstream base as 3.2.0, 3.1.0 and 3.0.0. For details on the upstream release, see the [Magento Open Source 2.4.9 release notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/magento-open-source/2-4-9).
 
@@ -105,15 +105,15 @@ The certified stack is unchanged from 3.2.0: PHP 8.4, Composer 2.10.2, MySQL 8.4
 
 Mage-OS 3.2.0 reaches end of life with this release.
 
-### Thanks to everyone who contributed!
+## Thanks to everyone who contributed!
 
 This release was made possible by:
 
 [@Bashev](https://github.com/Bashev), [@edorian](https://github.com/edorian), [@Hawksama](https://github.com/Hawksama), [@hostep](https://github.com/hostep), [@jeanmarcos-dev](https://github.com/jeanmarcos-dev), [@lucafuser](https://github.com/lucafuser), [@marcelmtz](https://github.com/marcelmtz), [@paales](https://github.com/paales), [@rhoerr](https://github.com/rhoerr), [@shlrkb](https://github.com/shlrkb), [@stollr](https://github.com/stollr), [@TuVanDev](https://github.com/TuVanDev)
 
-### How to upgrade
+## How to upgrade
 
-#### Upgrading from Mage-OS 3.2.x
+### Upgrading from Mage-OS 3.2.x
 
 ```bash
 composer require mage-os/product-community-edition=3.3.0 --no-update
@@ -121,7 +121,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 ```bash
 composer require mage-os/product-community-edition=^3.3 --no-update
@@ -129,7 +129,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

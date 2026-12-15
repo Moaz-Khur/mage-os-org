@@ -116,7 +116,7 @@ collections:
         display_fields: ['name']
         default: 'mage-os-team'
         required: false
-      - { label: 'Content', name: 'body', widget: 'markdown' }
+      - { label: 'Content', name: 'body', widget: 'markdown', hint: "Start sections with ##; the title is the page's main heading." }
 
   # Events
   - name: 'event'

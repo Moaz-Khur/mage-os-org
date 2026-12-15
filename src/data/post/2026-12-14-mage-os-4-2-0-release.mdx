@@ -17,7 +17,7 @@ Mage-OS 4.2.0 moves to Predis 3, so it installs on Composer 2.9 and later withou
 
 Mage-OS 4.2.0 is built on the same **Magento Open Source 2.4.9** base as 4.1.0, with no change to PHP support.
 
-### Installing with Composer 2.9 and later
+## Installing with Composer 2.9 and later
 
 Every `predis/predis` 2.x release now has a security advisory, and Composer 2.9 and later refuses to install a version with a known advisory. As a result, Mage-OS 4.1.0 could no longer be installed or upgraded with those Composer versions.
 
@@ -25,7 +25,7 @@ Mage-OS 4.2.0 requires `predis/predis` ^3.8, which includes the fixes. If you ad
 
 The core uses Predis only when the `phpredis` extension is not installed. If you have custom code that calls Predis directly, check it against Predis 3.
 
-### Check your Valkey session settings before upgrading
+## Check your Valkey session settings before upgrading
 
 <Callout type="warning" title="Stores with session save set to valkey">
 
@@ -46,12 +46,12 @@ bin/magento setup:config:set --session-save=valkey \
 
 ([#466](https://github.com/mage-os/mageos-magento2/pull/466)) by [@DavidLambauer](https://github.com/DavidLambauer)
 
-### New
+## New
 
 - **Currency rates from the European Central Bank.** The new import service reads the ECB daily reference rates. It needs no account or API key, and any base currency works as long as the ECB quotes it. ([#484](https://github.com/mage-os/mageos-magento2/pull/484)) by [@Bashev](https://github.com/Bashev)
 - **A configurable domain in the SMTP greeting.** The new **Local Domain** field (`system/smtp/local_domain`) sets the domain sent in the EHLO greeting. Some services, including Google's SMTP relay, reject the previous default of `[127.0.0.1]`. If the field is empty, nothing changes. ([#470](https://github.com/mage-os/mageos-magento2/pull/470)) by [@DavidLambauer](https://github.com/DavidLambauer)
 
-### Fixes
+## Fixes
 
 - **Cart price rules no longer match on a partial total in multi-address checkout.** A product subselection condition was checked against a running total, so a rule could apply when it should not. Configurable and bundle child rows are also no longer counted twice. ([#364](https://github.com/mage-os/mageos-magento2/pull/364)) by [@ajith107](https://github.com/ajith107)
 - **Free shipping on cart price rules is saved through the API.** `simple_free_shipping` now accepts the `RuleInterface::FREE_SHIPPING_*` constants. Previously the rule was stored without free shipping and the API still answered HTTP 200. ([#500](https://github.com/mage-os/mageos-magento2/pull/500)) by [@DavidLambauer](https://github.com/DavidLambauer)
@@ -67,7 +67,7 @@ bin/magento setup:config:set --session-save=valkey \
 - **`setup:performance:generate-fixtures` creates admin users again.** The fixture password now meets the bundled PCI 4 password rules. ([#483](https://github.com/mage-os/mageos-magento2/pull/483)) by [@MarcoKriechbaumer](https://github.com/MarcoKriechbaumer)
 - **The Login as Customer notification bar is back to its intended height.** The Mage-OS logo was displayed too large. ([#475](https://github.com/mage-os/mageos-magento2/pull/475)) by [@Bashev](https://github.com/Bashev)
 
-### Bundled add-on updates
+## Bundled add-on updates
 
 - **`mago-assistant/magento2-mago` 1.1.0 → 1.2.0.** Adds an "Ask Mago" bar to admin pages, optional image uploads, and new skills for layered navigation, product links, dead stock and categories. It also includes security fixes. Mago is still disabled by default. See the [Mago 1.2.0 release notes](https://github.com/mago-assistant/mago/releases/tag/v1.2.0).
 - **`mage-os/module-rma` 2.6.1 → 2.6.2.** Shows the order number instead of the internal order ID in the admin RMA grid, and translates the item condition label.
@@ -76,19 +76,19 @@ bin/magento setup:config:set --session-save=valkey \
 - **`aligent/magento2-pci-4-compatibility` 1.4.3 → 1.4.4.** Fixes a type error in console output.
 - **`mage-os/module-ai-base` 1.0.0 → 1.1.0.** Adds Opper and OpenCode as AI providers and redacts credentials from stack traces and logs. If you installed additional `symfony/ai-*` platform packages, update them to `^0.15`.
 
-### Our foundation
+## Our foundation
 
 For details on the upstream release, see the [Magento Open Source 2.4.9 release notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/magento-open-source/2-4-9).
 
 Additionally, [as per our release policy](https://mage-os.org/product/releases/), Mage-OS 4.1.0 reaches end of life with this release.
 
-### Thanks to everyone who shipped this one
+## Thanks to everyone who shipped this one
 
 [@DavidLambauer](https://github.com/DavidLambauer), [@rhoerr](https://github.com/rhoerr), [@marcelmtz](https://github.com/marcelmtz), [@Bashev](https://github.com/Bashev), [@ajith107](https://github.com/ajith107), [@ProxiBlue](https://github.com/ProxiBlue), [@lorenzhoyet](https://github.com/lorenzhoyet), [@nige-one](https://github.com/nige-one), [@iranimij](https://github.com/iranimij), [@mlparthtrivedi](https://github.com/mlparthtrivedi), [@MarcoKriechbaumer](https://github.com/MarcoKriechbaumer), [@keyral](https://github.com/keyral), [@Top-CMS](https://github.com/Top-CMS), [@gianporta](https://github.com/gianporta), [@SamueleMartini](https://github.com/SamueleMartini), [@avstudnitz](https://github.com/avstudnitz), [@Maksold](https://github.com/Maksold), [@lbajsarowicz](https://github.com/lbajsarowicz), [@aligent-lturner](https://github.com/aligent-lturner), [@michielgerritsen](https://github.com/michielgerritsen), [@cmuench](https://github.com/cmuench), [@jissereitsma](https://github.com/jissereitsma), [@haimanti-dekker](https://github.com/haimanti-dekker), [@mitchelvk](https://github.com/mitchelvk), [@mbm-peter](https://github.com/mbm-peter), [@henkvalk](https://github.com/henkvalk), [@Tjitse-E](https://github.com/Tjitse-E), [@Esteraa](https://github.com/Esteraa), [@Frank-Magmodules](https://github.com/Frank-Magmodules), [@Marvin-Magmodules](https://github.com/Marvin-Magmodules), and [@aleron75](https://github.com/aleron75).
 
-### How to upgrade
+## How to upgrade
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 Use `composer require-commerce`. It also updates the Composer plugins your root `composer.json` pins to the old release. A plain `composer require` stops with a conflict on `mage-os/composer-dependency-version-audit-plugin`.
 
@@ -98,13 +98,13 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### New installations
+### New installations
 
 ```bash
 composer create-project --repository-url=https://repo.mage-os.org/ mage-os/project-community-edition:4.2.0 my-store
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide/) for detailed instructions on switching to Mage-OS.
 

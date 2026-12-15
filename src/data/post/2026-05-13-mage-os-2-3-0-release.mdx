@@ -18,7 +18,7 @@ We are pleased to announce the release of **Mage-OS Distribution 2.3.0**, a secu
   follow soon.
 </Callout>
 
-### Our foundation
+## Our foundation
 
 The majority of changes in this release come directly from upstream. Mage-OS 2.3.0 is built on **Magento Open Source 2.4.8-p5**, which delivers a broad set of security improvements including GraphQL hardening (query complexity, nesting depth, request body size, malicious-code filtering), file upload hardening, database charset/collation handling, and URL rewrite storage refinements.
 
@@ -36,14 +36,14 @@ For full details on what's included from upstream, see the [Magento Open Source 
 | Redis      | Valkey 8 (or Redis 7.2+)   |
 | Varnish    | 7.7                        |
 
-### What's changed
+## What's changed
 
-#### Core security import
+### Core security import
 
 - **Magento 2.4.8-p5 security patches imported**
   All upstream 2.4.8-p5 security fixes are now incorporated into Mage-OS core, including GraphQL hardening, file upload protections, and DB initialization improvements.
 
-#### Mage-OS Add-on module updates
+### Mage-OS Add-on module updates
 
 - **Page Builder Template Import/Export updated to 1.8.0**
   - Added a security check on external files referenced through template imports ([@dadolun95](https://github.com/dadolun95))
@@ -66,11 +66,11 @@ For full details on what's included from upstream, see the [Magento Open Source 
 - **Page Builder Widget updated to 1.4.1**
   PHP 8.4 compatibility. ([#19](https://github.com/mage-os/module-page-builder-widget/pull/19)) by [@SamueleMartini](https://github.com/SamueleMartini)
 
-### Mirror updates
+## Mirror updates
 
 The latest Magento versions, including 2.4.8-p5, are also available from our public Magento mirror at [mirror.mage-os.org](https://mirror.mage-os.org). This mirror is a drop-in replacement for `repo.magento.com` (except Magento Marketplace), allowing you to install Magento without any login credentials.
 
-### Thanks to everyone who contributed!
+## Thanks to everyone who contributed!
 
 This release was made possible by:
 
@@ -79,22 +79,22 @@ This release was made possible by:
 - [@SamueleMartini](https://github.com/SamueleMartini) (Samuele Martini) — PHP 8.4 and 8.5 compatibility across six add-on modules
 - [@dadolun95](https://github.com/dadolun95) (Luca Visciola) — Security check for external files imported through Page Builder templates
 
-### Want to participate?
+## Want to participate?
 
 Mage-OS is a community-driven project, and we welcome contributions of all kinds. Whether you're fixing bugs, adding features, improving documentation, or helping with testing, your contributions make a difference.
 
 - [Mage-OS GitHub](https://github.com/mage-os)
 - [Mage-OS Discord](/discord-channel)
 
-### Installation
+## Installation
 
-#### New installations
+### New installations
 
 ```bash
 composer create-project --repository-url=https://repo.mage-os.org/ mage-os/project-community-edition=2.3.0 <install-directory-name>
 ```
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 ```bash
 composer require mage-os/product-community-edition=^2.3 --no-update
@@ -102,7 +102,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

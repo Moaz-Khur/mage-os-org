@@ -24,7 +24,7 @@ This release is the hard work of people around the globe shipping the things tha
 
 Mage-OS 4.0.0 is built on the same **Magento Open Source 2.4.9** base as 3.6.0, with no change to PHP support, so it remains a drop-in upgrade from 3.6.x. Most new features are off until you turn them on.
 
-### Mago, an AI assistant in your admin
+## Mago, an AI assistant in your admin
 
 ![The Mago chat panel answering a question about best sellers, then asking for confirmation before changing a live checkout setting](~/assets/images/blog/2026/mageos-4-0-mago.png)
 
@@ -36,26 +36,26 @@ Mago sits on top of our core `mage-os/module-ai-base`, so you can use it with wh
 
 Providers are configured under **Stores > Configuration > Mage-OS > AI Configuration**. API keys are encrypted at rest and are not shown again after saving, token usage is reported per module, service and store at **Reports > AI Token Usage**, and prompts and responses are not stored. Mago is the first module built on this layer; `mage-os/module-automatic-translation` still carries its own OpenAI configuration, so for now that one is set up separately.
 
-### SEO, AI discoverability and FAQs
+## SEO, AI discoverability and FAQs
 
 - **`module-seo`** — JSON-LD product, Organization and Breadcrumb schema with 16 product-type templates, configurables as ProductGroup, merchant-listing fields, Open Graph and Twitter cards, robots and canonical control, and multistore hreflang. Supersedes `module-meta-robots-tag` and `module-hreflang`.
 - **`module-aeo`** — `/llms.txt`, `/llms-full.txt`, `/llms.jsonl` and AI crawler controls for 14 known crawlers, defaulting to CCBot and Bytespider.
 - **`module-faq`** — an FAQ manager, a theme-agnostic widget, a Page Builder content type and FAQPage JSON-LD that matches the questions actually on the page.
 
-### Passwordless login
+## Passwordless login
 
 **`module-passkey-auth`** — WebAuthn and FIDO2 customer login on Luma and Hyvä with full REST and GraphQL, self-service passkey management, an admin revocation grid, and a passkey provider for admin 2FA. Off by default, and requires HTTPS.
 
-### Product feeds
+## Product feeds
 
 **`module-shopping-feed`** — Google Shopping, Google Local Inventory, Google Promotions, Meta, Pinterest, TikTok and Microsoft Merchant Center, with FTP and SFTP delivery, source-level local inventory feeds when MSI is present, and a per-product opt-out. An OpenAI Google-compatible preset is included in beta; validate a sample before relying on it.
 
-### Admin tooling
+## Admin tooling
 
 - **`module-extension-directory`** browses around 1,100 open-source modules from the admin, with installed and update badges read from your `composer.lock`. It never installs anything.
 - **`avstudnitz/scopehint2`** shows which scope a config value is overridden at, next to the field.
 
-### Multi-Source Inventory
+## Multi-Source Inventory
 
 - **Source-level reservations.** `inventory_reservation` gains `source_code` and `object_increment_id` for per-source allocation, and adds aggregation and indexing. This closes oversell between two orders drawing on the same physical source through different stocks.
 - **Oversell detection, invariant guards and reconciliation**, each separately configurable with optional hourly sweeps.
@@ -70,7 +70,7 @@ If you have customised order placement or shipment source selection, test those 
 
 </Callout>
 
-### Improvements and fixes under the hood
+## Improvements and fixes under the hood
 
 - Faster `setup:di:compile`, and smaller compiled output
 - Safer lazy loading — extensions whose constructors do real work are no longer lazy-loaded
@@ -80,7 +80,7 @@ If you have customised order placement or shipment source selection, test those 
 
 `n98/magerun2-dist` moves from `^9.4` to `^10.0`, a major version bump — check any scripts or CI that call magerun.
 
-### Upgrade notes
+## Upgrade notes
 
 <Callout type="warning" title="Remove module-meta-robots-tag and module-hreflang from your root composer.json">
 
@@ -105,7 +105,7 @@ A few other things to know before upgrading:
 
 The new packages add 30 packages to a default install, 541 to 571. The AI configuration layer brings the Symfony AI platform components along with `symfony/http-client`, `symfony/serializer`, `symfony/property-info` and `symfony/uid`. Passkey authentication brings `web-auth/webauthn-lib`, `web-auth/cose-lib` and `spomky-labs/cbor-php`.
 
-### Our foundation
+## Our foundation
 
 For details on the upstream release, see the [Magento Open Source 2.4.9 release notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/magento-open-source/2-4-9).
 
@@ -113,7 +113,7 @@ There are no infrastructure changes associated with this release.
 
 Additionally, [as per our release policy](https://mage-os.org/product/releases/), Mage-OS 3.6.0 reaches end of life with this release.
 
-### Thanks to everyone who shipped this one
+## Thanks to everyone who shipped this one
 
 [@jeanmarcos-dev](https://github.com/jeanmarcos-dev), [@rhoerr](https://github.com/rhoerr), [@max-dernovyi](https://github.com/max-dernovyi), [@pingiun](https://github.com/pingiun), [@jissereitsma](https://github.com/jissereitsma), [@TuVanDev](https://github.com/TuVanDev), [@Blumm](https://github.com/Blumm), [@melindash](https://github.com/melindash), [@marcelmtz](https://github.com/marcelmtz), [@mattmacrocket](https://github.com/mattmacrocket), [@CyberNativeAI](https://github.com/CyberNativeAI), [@GrimLink](https://github.com/GrimLink), [@SamueleMartini](https://github.com/SamueleMartini), [@ImanuelBertrand](https://github.com/ImanuelBertrand), [@boldbart](https://github.com/boldbart), [@rikwillems](https://github.com/rikwillems) and [@damienwebdev](https://github.com/damienwebdev).
 
@@ -125,9 +125,9 @@ And [@avstudnitz](https://github.com/avstudnitz), whose ScopeHint2 is bundled wi
 
 The new bundled modules come from their own teams. Mago and `mage-os/module-ai-base` from [@michielgerritsen](https://github.com/michielgerritsen) (Control Alt Delete), with [@haimanti-dekker](https://github.com/haimanti-dekker), [@Marvin-Magmodules](https://github.com/Marvin-Magmodules), [@mitchelvk](https://github.com/mitchelvk), [@Renews1337](https://github.com/Renews1337), [@mbm-peter](https://github.com/mbm-peter), [@henkvalk](https://github.com/henkvalk), [@GrimLink](https://github.com/GrimLink), [@gregor-RW](https://github.com/gregor-RW), [@JeroenBoersma](https://github.com/JeroenBoersma), [@cmuench](https://github.com/cmuench) and [@DavidLambauer](https://github.com/DavidLambauer). `module-seo`, `module-aeo` and `module-faq` from [@Sental](https://github.com/Sental), with [@XxXgeoXxX](https://github.com/XxXgeoXxX). `module-passkey-auth` from [@rhoerr](https://github.com/rhoerr) and [@brosenberger](https://github.com/brosenberger). `module-shopping-feed` from [Rocket Web](https://rocketweb.com/) and [@mattmacrocket](https://github.com/mattmacrocket). The extension directory from [@rhoerr](https://github.com/rhoerr).
 
-### How to upgrade
+## How to upgrade
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 Use `composer require-commerce`. It also updates the Composer plugins your root `composer.json` pins to the old release. A plain `composer require` stops with a conflict on `mage-os/composer-dependency-version-audit-plugin`.
 
@@ -137,13 +137,13 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### New installations
+### New installations
 
 ```bash
 composer create-project --repository-url=https://repo.mage-os.org/ mage-os/project-community-edition:4.0.0 my-store
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

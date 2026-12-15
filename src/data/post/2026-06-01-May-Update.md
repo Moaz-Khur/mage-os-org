@@ -8,8 +8,6 @@ excerpt: "Mage-OS 3.0 is here with an interactive installer, RMA support and PHP
 image: "~/assets/images/blog/2026/mage-os-may-blog.jpg"
 ---
 
-# Mage-OS Monthly Update 
-
 The past month has been one of the busiest and most exciting periods in the Mage-OS project so far. With the release of Mage-OS 3.0, preparations for the upcoming General Assembly, and growing community involvement, there is a lot to share.
 
 ## Mage-OS General Assembly 2026 – June 17

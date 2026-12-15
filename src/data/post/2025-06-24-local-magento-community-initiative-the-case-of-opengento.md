@@ -14,7 +14,7 @@ On 25th March, a couple of Mage-OS active members attended the first ever [Meet 
 
 They took on the responsibility of being the legal entity behind all the paperwork, be it legal or financial, including budget and taking financial risk for this very first edition, which turned out to be 10 times bigger than their usual week-ends. 
 
-# What is Opengento’s story?
+## What is Opengento’s story?
 
 Opengento is a non for profit organization (French law of 1901) whose purpose is to organize open-source events for the French-speaking developer community.
 
@@ -28,7 +28,7 @@ To put it briefly, Opengento is an association that publishes POCs & modules dur
 
 ![](~/assets/images/blog/2025/Opengento-weekend-1024x576.jpeg)
 
-# Who is Opengento 
+## Who is Opengento 
 
 The board is renewed every year and is currently represented by
 
@@ -55,7 +55,7 @@ Their mission is to 
 
 ![](~/assets/images/blog/2025/groupe-drone-1.jpg)
 
-# What innovation has been brought by Opengento?
+## What innovation has been brought by Opengento?
 
 Opengento came up with a variety of modules that allow you to add several types of loggers (GELF, Slack, and others), or access Magento without a password ([Hoodoor](https://hoodoor.com/))
 
@@ -93,7 +93,7 @@ Other functionalities developed over Opengento Hackathons include:
 
 [VIsit Opengento Github Repository here](https://github.com/opengento)
 
-# How does Opengento fit with Adobe, the Magento Association or Mage-OS?
+## How does Opengento fit with Adobe, the Magento Association or Mage-OS?
 
 ![](~/assets/images/blog/2025/20241010_095502-1024x768.jpg)
 

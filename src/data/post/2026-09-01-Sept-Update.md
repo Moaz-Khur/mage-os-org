@@ -8,8 +8,6 @@ excerpt: "Hackathons in Bologna and the Netherlands, 50+ pull requests in a day,
 image: "~/assets/images/blog/2026/mageos_blog_sept-update.jpg"
 ---
 
-# Mage-OS Monthly Update 
-
 October is here, and there is plenty happening across the Mage-OS community. Two recent hackathons turned ideas into working code, several new projects have landed in Mage-OS Lab, and the autumn event calendar is filling up quickly.
 
 Before we get into all of that, we need your input on something important.

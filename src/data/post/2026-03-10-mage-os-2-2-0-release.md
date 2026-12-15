@@ -13,7 +13,7 @@ author: mage-os-team
 
 We are excited to announce the release of **Mage-OS Distribution 2.2.0**, incorporating important security patches from upstream, along with bug fixes and UI improvements. We strongly recommend updating as soon as possible.
 
-### Our foundation
+## Our foundation
 
 Mage-OS 2.2.0 is built on **Magento Open Source 2.4.8-p4**, released today with a variety of security fixes.
 
@@ -31,7 +31,7 @@ Please check the [Magento Open Source 2.4.8 release notes](https://experiencelea
 | Redis | Valkey 8 (or Redis 7.2+) |
 | Varnish | 7.7 |
 
-### What's changed
+## What's changed
 
 - **Real column type introspection fix**
   Fixed an issue where `setup:db:status` and `setup:db-schema:upgrade` perpetually reported pending `modify_column` changes for certain `DOUBLE UNSIGNED` columns. ([#205](https://github.com/mage-os/mageos-magento2/pull/205)) by [@furan917](https://github.com/furan917)
@@ -45,11 +45,11 @@ Please check the [Magento Open Source 2.4.8 release notes](https://experiencelea
   - Structural improvements to the session expiry modal
   - Fixed z-index to ensure the session expiry modal renders above all other page elements
 
-### Mirror updates
+## Mirror updates
 
 The latest Magento versions, including 2.4.8-p4, are also available from our public Magento mirror at [mirror.mage-os.org](https://mirror.mage-os.org). This mirror is a drop-in replacement for `repo.magento.com` (except Magento Marketplace), allowing you to install Magento without any login credentials.
 
-### Thanks to everyone who contributed!
+## Thanks to everyone who contributed!
 
 Thank you to [@rhoerr](https://github.com/rhoerr) (Ryan Hoerr) and [@marcelmtz](https://github.com/marcelmtz) (Marcel Martinez) for handling this release!
 
@@ -59,22 +59,22 @@ This release was also made possible by the contributions of:
 - [@furan917](https://github.com/furan917) (Francis Gallagher)
 - [@aligent-lturner](https://github.com/aligent-lturner) (Lachlan Turner, [Aligent](https://github.com/aligent))
 
-### Want to participate?
+## Want to participate?
 
 Mage-OS is a community-driven project, and we welcome contributions of all kinds. Whether you're fixing bugs, adding features, improving documentation, or helping with testing, your contributions make a difference.
 
 - [Mage-OS GitHub](https://github.com/mage-os)
 - [Mage-OS Discord](/discord-channel)
 
-### Installation
+## Installation
 
-#### New installations
+### New installations
 
 ```bash
 composer create-project --repository-url=https://repo.mage-os.org/ mage-os/project-community-edition=2.2.0 <install-directory-name>
 ```
 
-#### Upgrading from a previous Mage-OS version
+### Upgrading from a previous Mage-OS version
 
 ```bash
 composer require mage-os/product-community-edition=^2.2 --no-update
@@ -82,7 +82,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

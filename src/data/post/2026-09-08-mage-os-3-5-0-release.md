@@ -17,11 +17,11 @@ It is built on the same **Magento Open Source 2.4.9** base as 3.4.0, with no dep
 
 **Please read the remediation section before you treat this as done.** [Sansec](https://sansec.io/research/stylesmuggler-0day), who discovered and reported the vulnerability, observed exploitation beginning **4 September 2026** — three days before Adobe published a fix — against stores that were fully patched at the time. Upgrading closes the hole. It does nothing about access an attacker may already have obtained.
 
-### Security
+## Security
 
 Adobe ships this fix as a `vendor/`-level hotfix rather than as a tagged Magento release, so there is no new Magento version equivalent. 3.5.0 tracks Magento Open Source 2.4.9, the same as 3.4.0. We have applied the patch onto the Mage-OS core so you get it through a normal Composer upgrade.
 
-#### StyleSmuggler — CVE-2026-75650
+### StyleSmuggler — CVE-2026-75650
 
 The exploit chain is multi-stage: an attacker first plants PHP into a file the application will later read (typically a failure report), then triggers evaluation of that content through the transactional email template pipeline. No admin session and no user interaction are required.
 
@@ -35,7 +35,7 @@ What changed in Mage-OS:
 - **`View\Element\BlockFactory`** resolves the DI preference and validates the resulting type against `BlockInterface` before instantiation.
 - **`Webapi\ErrorProcessor` and `pub/errors/processor.php`** prefix generated error reports with an execution guard and neutralize PHP open tags in report data.
 
-#### Additional protection specific to Mage-OS
+### Additional protection specific to Mage-OS
 
 Because StyleSmuggler was exploited before it was patched, and because the underlying pattern — attacker-influenced content reaching a template evaluation path — has produced repeated findings in this area, 3.5.0 adds three hardening layers on top of Adobe's fix. This is additional protection specific to Mage-OS; it is not part of Adobe's patch.
 
@@ -43,13 +43,13 @@ Because StyleSmuggler was exploited before it was patched, and because the under
 - **Directive output neutralization.** Resolved directive output is neutralized so a later filtering pass cannot re-parse it, closing the class of bug where a directive's *result* is treated as a new template.
 - **Template include-path validation.** A new `SecurePathValidator` anchors template include paths to the application root.
 
-#### September isolated patch — APSB26-138
+### September isolated patch — APSB26-138
 
 Adobe's September scheduled bulletin, [APSB26-138](https://helpx.adobe.com/security/products/magento/apsb26-138.html), shipped as the isolated patch `249-2026-09-001-CE`. It includes [CVE-2026-77111](https://nvd.nist.gov/vuln/detail/CVE-2026-77111), an incorrect-authorization issue leading to a security feature bypass, rated CVSS 8.7. **For the full issue list, CVE identifiers and severity ratings, see [APSB26-138](https://helpx.adobe.com/security/products/magento/apsb26-138.html).**
 
 It contributes seven further fixes, including an ACL bypass in the admin backup rollback controller, path traversal and arbitrary file deletion in the ImportExport export-file controller, an IDOR in InstantPurchase address loading, a quote-ownership check in PayPal Express checkout, an XSS in the admin order-create screen, and a double-encoding bypass in `Escaper::escapeXssInUrl()`.
 
-### Patching is not the whole remediation
+## Patching is not the whole remediation
 
 If your store was reachable between 4 and 7 September, treat it as potentially compromised until you have evidence otherwise.
 
@@ -61,14 +61,14 @@ If your store was reachable between 4 and 7 September, treat it as potentially c
 
 Step 3 is the one that matters most.
 
-### Other fixes
+## Other fixes
 
 - **The Weee item price renderer no longer divides by zero** when `qty_ordered` is 0. ([#329](https://github.com/mage-os/mageos-magento2/pull/329)) by [@TuVanDev](https://github.com/TuVanDev)
 - **The persistent quote cleanup cron no longer loops indefinitely**, and its batches are bounded. ([#333](https://github.com/mage-os/mageos-magento2/pull/333)) by [@TuVanDev](https://github.com/TuVanDev)
 - **On-the-fly image regeneration works for images with no media gallery row.** It previously failed silently. ([#336](https://github.com/mage-os/mageos-magento2/pull/336)) by [@emetik](https://github.com/emetik)
 - **`MockCreationTrait::createPartialMockWithReflection()` no longer fatals** on interfaces declaring more abstract methods than the test requested. ([#332](https://github.com/mage-os/mageos-magento2/pull/332)) by [@ProxiBlue](https://github.com/ProxiBlue)
 
-### Upgrade notes
+## Upgrade notes
 
 **Email template previews now require explicit ACL resources.** An admin role with access to the email or newsletter template grids but without `Magento_Email::template`, `Magento_Newsletter::template` or `Magento_Newsletter::queue` will see an empty preview instead of rendered output. Those resources already exist in earlier versions — they simply were not enforced on the preview blocks — so you can grant them explicitly before upgrading.
 
@@ -78,7 +78,7 @@ Step 3 is the one that matters most.
 
 **Template include paths are validated against the application root.** Custom template engines or deployment layouts that render templates from outside the application root will need those paths brought inside it.
 
-### Bundled add-on updates
+## Bundled add-on updates
 
 Two bundled add-ons moved in this release:
 
@@ -87,7 +87,7 @@ Two bundled add-ons moved in this release:
 
 Every other bundled add-on carries the same version as in 3.4.0.
 
-### Our foundation
+## Our foundation
 
 Mage-OS 3.5.0 is built on **Magento Open Source 2.4.9**, the same upstream base as 3.4.0, 3.3.0, 3.2.0, 3.1.0 and 3.0.0. For details on the upstream release, see the [Magento Open Source 2.4.9 release notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/magento-open-source/2-4-9).
 
@@ -97,7 +97,7 @@ There are no dependency additions, removals or constraint changes anywhere in th
 
 Mage-OS 3.4.0 reaches end of life with this release.
 
-### Thanks to everyone who contributed!
+## Thanks to everyone who contributed!
 
 This release was made possible by:
 
@@ -107,9 +107,9 @@ With thanks to [@michielgerritsen](https://github.com/michielgerritsen) for revi
 
 Upstream credit to Adobe for the security patches this release ports, and to [Sansec](https://sansec.io/research/stylesmuggler-0day) for discovering StyleSmuggler and reporting it.
 
-### How to upgrade
+## How to upgrade
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 ```bash
 composer require mage-os/product-community-edition=^3.5 --no-update
@@ -117,7 +117,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

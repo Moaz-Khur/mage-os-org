@@ -15,7 +15,7 @@ It ports Adobe's isolated security patch `249-2026-08-001-CE`, released as part 
 
 One thing to read before you upgrade: the media gallery fix deliberately changes admin behaviour, and some administrator roles will lose access they currently have. See the upgrade notes below.
 
-### Security
+## Security
 
 Adobe ships these fixes as `vendor/`-level isolated patches rather than as a tagged Magento release, so there is no new upstream version to move to — 3.4.0 tracks Magento Open Source 2.4.9, the same as 3.3.0. We have mapped the patch onto the Mage-OS source tree so you get it through a normal Composer upgrade.
 
@@ -36,11 +36,11 @@ The underscore.js update covered by the same bulletin already shipped in Mage-OS
 
 The affected code lives in core packages that Mage-OS 3.0.0 through 3.3.0 pin at exact versions, so there is no practical per-package workaround. Upgrading is the fix.
 
-### Other fixes
+## Other fixes
 
 - **The admin new-product page no longer throws a `TypeError`** when the `type` parameter is missing or is not a string. ([#318](https://github.com/mage-os/mageos-magento2/pull/318)) by [@michielgerritsen](https://github.com/michielgerritsen)
 
-### Upgrade notes
+## Upgrade notes
 
 **Some administrators will lose media gallery access, and this is intentional.** After upgrading, any admin role that has **Content > Media Gallery** but does *not* have the individual *Upload assets*, *Insert assets*, *Delete assets*, *Create folder* or *Delete folder* resources will find those operations denied in the WYSIWYG image browser. Previously the top-level permission was enough on its own.
 
@@ -50,7 +50,7 @@ The good news is you can prepare ahead of time: those granular resources already
 
 **`Magento_Cms` now depends on `Magento_MediaGalleryUiApi`.** Both modules ship in the standard distribution, so no action is needed for normal installations. Custom distributions that strip `Magento_MediaGalleryUiApi` will need to keep it.
 
-### Our foundation
+## Our foundation
 
 Mage-OS 3.4.0 is built on **Magento Open Source 2.4.9**, the same upstream base as 3.3.0, 3.2.0, 3.1.0 and 3.0.0. For details on the upstream release, see the [Magento Open Source 2.4.9 release notes](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/magento-open-source/2-4-9).
 
@@ -60,7 +60,7 @@ Every bundled add-on carries the same version as in 3.3.0, and there are no depe
 
 Mage-OS 3.3.0 reaches end of life with this release.
 
-### Thanks to everyone who contributed!
+## Thanks to everyone who contributed!
 
 This release was made possible by:
 
@@ -68,9 +68,9 @@ This release was made possible by:
 
 With upstream credit to Adobe for the security patch this release ports.
 
-### How to upgrade
+## How to upgrade
 
-#### Upgrading from Mage-OS 3.3.x
+### Upgrading from Mage-OS 3.3.x
 
 ```bash
 composer require mage-os/product-community-edition=3.4.0 --no-update
@@ -78,7 +78,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Upgrading from an older Mage-OS version
+### Upgrading from an older Mage-OS version
 
 ```bash
 composer require mage-os/product-community-edition=^3.4 --no-update
@@ -86,7 +86,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

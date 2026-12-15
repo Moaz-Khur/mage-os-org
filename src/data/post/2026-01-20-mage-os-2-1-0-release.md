@@ -13,7 +13,7 @@ We are excited to announce the release of **Mage-OS Distribution 2.1.0**, contin
 
 This release includes bug fixes, performance improvements, expanded database compatibility, and new developer tools.
 
-### Our foundation
+## Our foundation
 
 Mage-OS 2.1.0 is based on a solid foundation of proven, well-supported software:
 
@@ -29,7 +29,7 @@ Mage-OS 2.1.0 is based on a solid foundation of proven, well-supported software:
 | Redis | Valkey 8 (or Redis 7.2+) |
 | Varnish | 7.7 |
 
-### Bug fixes
+## Bug fixes
 
 Several issues have been resolved in this release:
 
@@ -47,9 +47,9 @@ Fixed setup:di:compile to generate plugins in the correct area order, preventing
     - Fixed css hiding other modal form labels ([#10](https://github.com/mage-os/module-page-builder-widget/pull/10))
     - Fixed virtualTypes on Block classes used by widgets ([#13](https://github.com/mage-os/module-page-builder-widget/pull/13))
 
-### New features
+## New features
 
-#### Theme registration status command
+### Theme registration status command
 
 A new CLI command helps developers identify themes that exist in the filesystem but are not registered in the database:
 
@@ -59,7 +59,7 @@ bin/magento theme:registration:status
 
 This helps detect when theme changes require setup to be run, for zero-downtime deployment processes. ([#186](https://github.com/mage-os/mageos-magento2/pull/186))
 
-#### Queue configuration status command
+### Queue configuration status command
 
 A new CLI command detects inconsistencies in message queue configuration for both MySQL and AMQP (RabbitMQ/AmazonMQ) backends:
 
@@ -69,7 +69,7 @@ bin/magento queue:config:status
 
 This helps detect when message queue changes require setup to be run, for zero-downtime deployment processes and health checks. ([#188](https://github.com/mage-os/mageos-magento2/pull/188))
 
-### Expanded database support
+## Expanded database support
 
 We've expanded database compatibility to better match real-world hosting environments:
 
@@ -78,7 +78,7 @@ We've expanded database compatibility to better match real-world hosting environ
 
 This gives you more flexibility in choosing your database server and makes upgrades smoother. ([#189](https://github.com/mage-os/mageos-magento2/pull/189))
 
-### Thanks to everyone who contributed!
+## Thanks to everyone who contributed!
 
 This release was made possible by the contributions of our community members:
 
@@ -91,22 +91,22 @@ This release was made possible by the contributions of our community members:
 - [@rogerdz](https://github.com/rogerdz)
 - [@samdjames](https://github.com/samdjames) (Sam James)
 
-### Want to participate?
+## Want to participate?
 
 Mage-OS is a community-driven project, and we welcome contributions of all kinds. Whether you're fixing bugs, adding features, improving documentation, or helping with testing, your contributions make a difference.
 
 - [Mage-OS GitHub](https://github.com/mage-os)
 - [Mage-OS Discord](/discord-channel)
 
-### Installation
+## Installation
 
-#### New installations
+### New installations
 
 ```bash
 composer create-project --repository-url=https://repo.mage-os.org/ mage-os/project-community-edition=2.1.0 <install-directory-name>
 ```
 
-#### Upgrading from a previous Mage-OS version
+### Upgrading from a previous Mage-OS version
 
 ```bash
 composer require mage-os/product-community-edition=^2.1 --no-update
@@ -114,7 +114,7 @@ composer update
 bin/magento setup:upgrade
 ```
 
-#### Migrating from Adobe Commerce or Magento Open Source
+### Migrating from Adobe Commerce or Magento Open Source
 
 See our [migration guide](/get-started/migration-guide) for detailed instructions on switching to Mage-OS.
 

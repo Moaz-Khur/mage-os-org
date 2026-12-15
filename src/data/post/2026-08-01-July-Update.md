@@ -8,8 +8,6 @@ excerpt: "July brought Mage-OS 3.2.0, progress on SEO and AI tooling, new commun
 image: "~/assets/images/blog/2026/mageos_blog_july-update.jpg"
 ---
 
-# Mage-OS Monthly Update – July 2026
-
 July was a busy month across the Mage-OS project. We shipped an important security release, continued work on developer and AI tooling, saw progress across several community modules, and explored improvements to the way Mage-OS itself is built and maintained.
 
 Here's what happened this month.
