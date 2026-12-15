@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
   "organisation": "mage-os-lab",
-  "catalogueUpdatedAt": "2026-12-07T18:29:53.018Z",
+  "catalogueUpdatedAt": "2026-12-15T00:35:18.046Z",
   "methodology": {
     "label": "Repository quality signals",
     "totalSignals": 6,
@@ -34,11 +34,11 @@
       "archived": false,
       "sourceUpdatedAt": "2026-10-25T17:30:34Z",
       "sourceCommit": "5f8f337f6c1fb0d330d0f20ff3b9a9b948feb54c",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "Python",
       "license": "OSL-3.0",
-      "stars": 6,
+      "stars": 7,
       "forks": 1,
       "openIssues": 0,
       "defaultBranch": "main",
@@ -82,7 +82,7 @@
       "archived": false,
       "sourceUpdatedAt": "2025-04-14T13:17:49Z",
       "sourceCommit": "92271f4e7da0ffe6307079ce94c029c98966143e",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "0.1.0",
         "date": "2023-12-17T17:39:51Z"
@@ -138,7 +138,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:36:36Z",
       "sourceCommit": "ed9b40715177ac6aad193030d235a38ce2bb2fdd",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.1",
         "date": "2026-10-25T18:53:22Z"
@@ -194,7 +194,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:36:38Z",
       "sourceCommit": "70c653f63ff5addedb7059aa886a1c6dcc1b1e3f",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.1",
         "date": "2026-10-25T18:53:20Z"
@@ -250,7 +250,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-01T10:19:53Z",
       "sourceCommit": "66cc57c054625739d42760534514cd5db102ae3a",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "0.2.2",
         "date": "2026-07-08T16:00:25Z"
@@ -331,7 +331,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:08:01Z",
       "sourceCommit": "5938f3284bebcf3ec525b3294927958f55d8f85b",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "OSL-3.0",
@@ -389,7 +389,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-01T09:21:42Z",
       "sourceCommit": "13bb8454de562038a1e50dbbab9942d0b460205a",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.1",
         "date": "2026-04-14T13:49:44Z"
@@ -397,8 +397,8 @@
       "language": "TypeScript",
       "license": "MIT",
       "stars": 31,
-      "forks": 6,
-      "openIssues": 1,
+      "forks": 7,
+      "openIssues": 6,
       "defaultBranch": "main",
       "commitCount": 98,
       "contributors": [
@@ -460,7 +460,7 @@
       "archived": true,
       "sourceUpdatedAt": "2023-10-06T08:10:55Z",
       "sourceCommit": "ec2a26ee2f4d98eafc307678c5321b279debab49",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": null,
       "license": null,
@@ -511,9 +511,9 @@
       "caveat": "Off by default, and it only emails newsletter subscribers unless set otherwise. On the Luma checkout, guests are reminded only after the shipping step; Hyvä Checkout has not been verified.",
       "package": "mage-os/module-abandoned-cart",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-05T18:41:24Z",
-      "sourceCommit": "941e5697d4cd71f4359d4891a18dbcc843c25de9",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-12T15:34:41Z",
+      "sourceCommit": "4c884ea1ab4fd10b820af77cc804c20d8edbb835",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.5.0",
         "date": "2026-11-28T16:44:19Z"
@@ -522,14 +522,19 @@
       "license": "OSL-3.0",
       "stars": 1,
       "forks": 0,
-      "openIssues": 2,
+      "openIssues": 1,
       "defaultBranch": "main",
-      "commitCount": 14,
+      "commitCount": 19,
       "contributors": [
         {
           "login": "lorenzhoyet",
           "url": "https://github.com/lorenzhoyet",
-          "contributions": 14
+          "contributions": 18
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 1
         }
       ],
       "quality": {
@@ -564,7 +569,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-10-26T03:01:16Z",
       "sourceCommit": null,
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": null,
       "license": null,
@@ -606,7 +611,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-07-21T14:21:57Z",
       "sourceCommit": "0ab87073c770c500c972197485b1370b68ed48c3",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "0.9.3",
         "date": "2026-07-21T14:21:57Z"
@@ -662,7 +667,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T19:45:21Z",
       "sourceCommit": "b238b2e47577fa90de0aa48351258edd1820b76f",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "MIT",
@@ -708,25 +713,25 @@
       "caveat": "Installing adds database indexes to order and quote tables, so on a large store run setup:upgrade outside peak traffic.",
       "package": "mage-os/module-advanced-report",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-05T18:08:08Z",
-      "sourceCommit": "35b65b1aa8b3b24adc463a2cee46cc8798daeddc",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-12T13:22:14Z",
+      "sourceCommit": "d7a14c2d0aa02478c7a78bfcbb67152c95d411a7",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
-        "tag": "1.0.1",
-        "date": "2026-11-28T15:10:54Z"
+        "tag": "1.0.2",
+        "date": "2026-12-09T16:20:10Z"
       },
       "language": "PHP",
       "license": "MIT",
       "stars": 2,
       "forks": 1,
-      "openIssues": 1,
+      "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 66,
+      "commitCount": 73,
       "contributors": [
         {
           "login": "lucafuser",
           "url": "https://github.com/lucafuser",
-          "contributions": 43
+          "contributions": 48
         },
         {
           "login": "SamueleMartini",
@@ -737,6 +742,11 @@
           "login": "gianporta",
           "url": "https://github.com/gianporta",
           "contributions": 7
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 1
         }
       ],
       "quality": {
@@ -771,7 +781,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T19:45:23Z",
       "sourceCommit": "2d0341b85fa8cde77818432c136f8b7f429f7bc6",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.2.5",
         "date": "2026-07-28T02:40:34Z"
@@ -842,7 +852,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:08:11Z",
       "sourceCommit": "3175160388d0593bef472af90a538cd4e70392de",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.0",
         "date": "2026-11-28T23:09:38Z"
@@ -903,7 +913,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-11-06T18:37:03Z",
       "sourceCommit": "b3c95e8d6e52c0ab37e128dd88c7dff4fb28810f",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "2.0.0",
         "date": "2026-10-10T16:00:47Z"
@@ -952,9 +962,9 @@
       "caveat": "The README labels this as a proof of concept and does not yet document finished features.",
       "package": "mage-os/module-alpine-loader",
       "archived": false,
-      "sourceUpdatedAt": "2026-09-02T15:01:38Z",
-      "sourceCommit": "5b84039b35461c1a1d948b6d4809c2a597d23c86",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T19:25:35Z",
+      "sourceCommit": "653b73d56159a4fab73a257e379de379d9a3ff7e",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "HTML",
       "license": "MIT",
@@ -962,12 +972,12 @@
       "forks": 1,
       "openIssues": 0,
       "defaultBranch": "master",
-      "commitCount": 18,
+      "commitCount": 21,
       "contributors": [
         {
           "login": "jissereitsma",
           "url": "https://github.com/jissereitsma",
-          "contributions": 16
+          "contributions": 19
         },
         {
           "login": "JeroenBoersma",
@@ -1010,9 +1020,9 @@
       "caveat": null,
       "package": "mage-os/module-alpine-local-storage",
       "archived": false,
-      "sourceUpdatedAt": "2026-09-02T15:01:39Z",
-      "sourceCommit": "444e6c8db52dcd354a619952f8f2810815dbf297",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T19:25:55Z",
+      "sourceCommit": "c267a91c975a5437e29307efbc57e17c5848f765",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "JavaScript",
       "license": null,
@@ -1020,12 +1030,12 @@
       "forks": 0,
       "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 19,
+      "commitCount": 22,
       "contributors": [
         {
           "login": "jissereitsma",
           "url": "https://github.com/jissereitsma",
-          "contributions": 18
+          "contributions": 21
         },
         {
           "login": "dadolun95",
@@ -1063,9 +1073,9 @@
       "caveat": null,
       "package": "mage-os/module-alpine-messages",
       "archived": false,
-      "sourceUpdatedAt": "2026-09-02T15:01:41Z",
-      "sourceCommit": "25361890a0ff74f44d7c7e7607000295ab3483cb",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T19:26:13Z",
+      "sourceCommit": "f5803367af06c2051e8f45469b7103685428a15b",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "JavaScript",
       "license": null,
@@ -1073,12 +1083,12 @@
       "forks": 0,
       "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 20,
+      "commitCount": 23,
       "contributors": [
         {
           "login": "jissereitsma",
           "url": "https://github.com/jissereitsma",
-          "contributions": 19
+          "contributions": 22
         },
         {
           "login": "dadolun95",
@@ -1116,9 +1126,9 @@
       "caveat": null,
       "package": "mage-os/module-alpine-minicart",
       "archived": false,
-      "sourceUpdatedAt": "2026-11-26T13:56:45Z",
-      "sourceCommit": "6add8ffaf433cc14e060b03a2234b51a50818b4e",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T19:26:27Z",
+      "sourceCommit": "99a5cba54cbe2ca80f5bdd4a71ada416699f3828",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "0.0.1",
         "date": "2026-11-26T13:56:45Z"
@@ -1129,12 +1139,12 @@
       "forks": 0,
       "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 23,
+      "commitCount": 27,
       "contributors": [
         {
           "login": "jissereitsma",
           "url": "https://github.com/jissereitsma",
-          "contributions": 22
+          "contributions": 26
         },
         {
           "login": "dadolun95",
@@ -1170,29 +1180,35 @@
       "requirements": "Not yet documented",
       "compatibility": "Check the package constraints and README against your store version before installing.",
       "caveat": "The repository was created recently and is still empty.",
-      "package": null,
+      "package": "mage-os/module-b2b",
       "archived": false,
-      "sourceUpdatedAt": "2026-11-20T11:16:13Z",
-      "sourceCommit": null,
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-12T15:20:03Z",
+      "sourceCommit": "7dbb60d461573155e7a4f1547bff826afda16e99",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
-      "language": null,
+      "language": "PHP",
       "license": null,
       "stars": 0,
       "forks": 0,
-      "openIssues": 8,
+      "openIssues": 11,
       "defaultBranch": "main",
-      "commitCount": 0,
-      "contributors": [],
+      "commitCount": 1,
+      "contributors": [
+        {
+          "login": "nicolasperic-ba",
+          "url": "https://github.com/nicolasperic-ba",
+          "contributions": 1
+        }
+      ],
       "quality": {
-        "score": 1,
+        "score": 2,
         "total": 6,
         "label": "Incubating",
         "signals": {
           "documentation": false,
           "installable": false,
           "release": false,
-          "tests": false,
+          "tests": true,
           "automation": false,
           "recentActivity": true
         }
@@ -1214,25 +1230,25 @@
       "caveat": null,
       "package": "mage-os/module-blog",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-06T20:00:14Z",
-      "sourceCommit": "1088ca659cd34ba79364374bdc2eb8c3d112a9ed",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-13T16:06:27Z",
+      "sourceCommit": "5b66ccf979eef0a54ce43f1a5ed182682c95faca",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.7.0",
         "date": "2026-12-03T09:40:14Z"
       },
       "language": "PHP",
       "license": "OSL-3.0",
-      "stars": 26,
+      "stars": 27,
       "forks": 9,
-      "openIssues": 2,
+      "openIssues": 1,
       "defaultBranch": "main",
-      "commitCount": 330,
+      "commitCount": 372,
       "contributors": [
         {
           "login": "DavidLambauer",
           "url": "https://github.com/DavidLambauer",
-          "contributions": 217
+          "contributions": 259
         },
         {
           "login": "Sental",
@@ -1317,7 +1333,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-06T19:59:43Z",
       "sourceCommit": "afec89f11aee4a352dc96e3880e17385fcf4c348",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.0.0",
         "date": "2026-09-01T06:53:54Z"
@@ -1388,7 +1404,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-06T19:59:46Z",
       "sourceCommit": "7c3ee75ddf7eb6d11b5f138b42daadf2ba3f9c65",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.0.0",
         "date": "2026-10-12T06:43:54Z"
@@ -1442,21 +1458,26 @@
       "caveat": null,
       "package": "mage-os/module-catalog-data-ai",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-05T19:45:25Z",
-      "sourceCommit": "7e387d8fdba715995c73f2a3b68625c7296de43a",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T19:50:10Z",
+      "sourceCommit": "7b4124a15ebb5a70749213a223471eb44d5bc8b6",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
-        "tag": "2.0.0",
-        "date": "2026-11-28T23:06:27Z"
+        "tag": "2.0.7",
+        "date": "2026-12-14T19:50:11Z"
       },
       "language": "PHP",
       "license": "MIT",
       "stars": 40,
       "forks": 10,
-      "openIssues": 7,
+      "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 68,
+      "commitCount": 89,
       "contributors": [
+        {
+          "login": "DavidLambauer",
+          "url": "https://github.com/DavidLambauer",
+          "contributions": 30
+        },
         {
           "login": "ryansunxl",
           "url": "https://github.com/ryansunxl",
@@ -1465,17 +1486,17 @@
         {
           "login": "rhoerr",
           "url": "https://github.com/rhoerr",
-          "contributions": 13
-        },
-        {
-          "login": "DavidLambauer",
-          "url": "https://github.com/DavidLambauer",
-          "contributions": 11
+          "contributions": 14
         },
         {
           "login": "SamueleMartini",
           "url": "https://github.com/SamueleMartini",
           "contributions": 4
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 1
         },
         {
           "login": "ProxiBlue",
@@ -1540,7 +1561,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T19:45:27Z",
       "sourceCommit": "a751b4b3ddd1ec94a778aa00f74b48a3bc276011",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "MIT",
@@ -1588,7 +1609,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-09-28T13:06:32Z",
       "sourceCommit": "aa602353bab1cd05f46974d811f58242699bd381",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "OSL-3.0",
@@ -1628,9 +1649,9 @@
       "caveat": "It schedules whether a page or block is enabled, not changes to its content. Content Versions does that.",
       "package": "mage-os/module-content-schedule",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-05T18:41:26Z",
-      "sourceCommit": "5f79521a7b9548d7f3c15b7be6c7405689f9297a",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-12T08:35:35Z",
+      "sourceCommit": "81284f122b5a6e4a655d2c1e801d364ac6ccd9e0",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.3.0",
         "date": "2026-11-28T16:44:23Z"
@@ -1639,14 +1660,19 @@
       "license": "OSL-3.0",
       "stars": 0,
       "forks": 0,
-      "openIssues": 1,
+      "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 18,
+      "commitCount": 22,
       "contributors": [
         {
           "login": "lorenzhoyet",
           "url": "https://github.com/lorenzhoyet",
-          "contributions": 17
+          "contributions": 18
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 3
         },
         {
           "login": "DavidLambauer",
@@ -1684,9 +1710,9 @@
       "caveat": "Each update changes a single page or block; there are no campaigns that group several.",
       "package": "mage-os/module-content-versions",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-05T18:41:29Z",
-      "sourceCommit": "3e66e6e949f48eeccd682e5402466eea4bb97802",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-12T08:35:36Z",
+      "sourceCommit": "4a75d103cd43d678473f1b6fb1bc234a105369f2",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.2.0",
         "date": "2026-11-28T16:44:28Z"
@@ -1695,14 +1721,19 @@
       "license": "OSL-3.0",
       "stars": 0,
       "forks": 0,
-      "openIssues": 1,
+      "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 13,
+      "commitCount": 15,
       "contributors": [
         {
           "login": "lorenzhoyet",
           "url": "https://github.com/lorenzhoyet",
-          "contributions": 10
+          "contributions": 11
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 1
         },
         {
           "login": "DavidLambauer",
@@ -1734,34 +1765,58 @@
       "category": "Other",
       "kind": "Lab project",
       "howToUse": "See the repository README for current usage guidance.",
-      "install": "See the repository for installation guidance",
-      "requirements": "See repository documentation",
+      "install": "composer require mage-os/module-customer-custom-attributes",
+      "requirements": "PHP ~8.3.0||~8.4.0||~8.5.0; Mage-OS or Magento 2",
       "compatibility": "Check the package constraints and README against your store version before installing.",
       "caveat": null,
-      "package": null,
+      "package": "mage-os/module-customer-custom-attributes",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-04T14:46:19Z",
-      "sourceCommit": null,
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
-      "latestRelease": null,
-      "language": null,
-      "license": null,
-      "stars": 0,
+      "sourceUpdatedAt": "2026-12-14T12:32:33Z",
+      "sourceCommit": "0776bdc1c770554ec98cb451d97fbfd21f618729",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
+      "latestRelease": {
+        "tag": "v0.1.3",
+        "date": "2026-12-14T12:30:49Z"
+      },
+      "language": "PHP",
+      "license": "OSL-3.0",
+      "stars": 1,
       "forks": 0,
       "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 0,
-      "contributors": [],
+      "commitCount": 72,
+      "contributors": [
+        {
+          "login": "yuriy-boyko",
+          "url": "https://github.com/yuriy-boyko",
+          "contributions": 55
+        },
+        {
+          "login": "gianporta",
+          "url": "https://github.com/gianporta",
+          "contributions": 12
+        },
+        {
+          "login": "DavidLambauer",
+          "url": "https://github.com/DavidLambauer",
+          "contributions": 4
+        },
+        {
+          "login": "cavalier79",
+          "url": "https://github.com/cavalier79",
+          "contributions": 1
+        }
+      ],
       "quality": {
-        "score": 1,
+        "score": 6,
         "total": 6,
-        "label": "Incubating",
+        "label": "Strong signals",
         "signals": {
-          "documentation": false,
-          "installable": false,
-          "release": false,
-          "tests": false,
-          "automation": false,
+          "documentation": true,
+          "installable": true,
+          "release": true,
+          "tests": true,
+          "automation": true,
           "recentActivity": true
         }
       }
@@ -1776,34 +1831,43 @@
       "category": "Other",
       "kind": "Lab project",
       "howToUse": "See the repository README for current usage guidance.",
-      "install": "See the repository for installation guidance",
-      "requirements": "See repository documentation",
+      "install": "composer require mage-os/module-customer-custom-attributes-hyva-checkout",
+      "requirements": "PHP ~8.3.0||~8.4.0||~8.5.0; Mage-OS or Magento 2",
       "compatibility": "Check the package constraints and README against your store version before installing.",
       "caveat": null,
-      "package": null,
+      "package": "mage-os/module-customer-custom-attributes-hyva-checkout",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-04T14:47:45Z",
-      "sourceCommit": null,
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
-      "latestRelease": null,
-      "language": null,
-      "license": null,
+      "sourceUpdatedAt": "2026-12-14T12:30:54Z",
+      "sourceCommit": "76e31c02232e7a9c3d16cedc914fb47e439aa15b",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
+      "latestRelease": {
+        "tag": "v0.1.3",
+        "date": "2026-12-14T12:30:56Z"
+      },
+      "language": "PHP",
+      "license": "OSL-3.0",
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 0,
-      "contributors": [],
+      "commitCount": 10,
+      "contributors": [
+        {
+          "login": "yuriy-boyko",
+          "url": "https://github.com/yuriy-boyko",
+          "contributions": 10
+        }
+      ],
       "quality": {
-        "score": 1,
+        "score": 6,
         "total": 6,
-        "label": "Incubating",
+        "label": "Strong signals",
         "signals": {
-          "documentation": false,
-          "installable": false,
-          "release": false,
-          "tests": false,
-          "automation": false,
+          "documentation": true,
+          "installable": true,
+          "release": true,
+          "tests": true,
+          "automation": true,
           "recentActivity": true
         }
       }
@@ -1826,7 +1890,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T19:45:29Z",
       "sourceCommit": "f59c5694629361d8600dc916f0af652752916ad1",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "MIT",
@@ -1874,7 +1938,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-11-13T14:47:20Z",
       "sourceCommit": "09535aece017be333331247a3e526b880a220c9b",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.0",
         "date": "2026-11-04T14:24:27Z"
@@ -1930,7 +1994,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:23:20Z",
       "sourceCommit": "8e5a839a2b006d71201666686785cd913d4c8c05",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v0.6.4",
         "date": "2026-12-03T08:11:02Z"
@@ -1981,7 +2045,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-04-19T20:56:23Z",
       "sourceCommit": "31be8fa4a9d8af3405895de694950d20d027e6d5",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.1.0",
         "date": "2026-04-19T20:56:24Z"
@@ -2037,7 +2101,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-08-02T18:40:47Z",
       "sourceCommit": null,
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": null,
       "license": null,
@@ -2077,9 +2141,9 @@
       "caveat": "The multi-address checkout ignores gift cards. Hyvä Checkout support is written from its layouts but has not been run.",
       "package": "mage-os/module-gift-card",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-05T18:41:32Z",
-      "sourceCommit": "7c57e187f701648bc24cd960b51073e5e3e11f9e",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-12T08:59:43Z",
+      "sourceCommit": "cb69702d3e3f9cb10f87e09dd430088081a673a1",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "2.2.0",
         "date": "2026-11-28T16:44:32Z"
@@ -2088,14 +2152,19 @@
       "license": "OSL-3.0",
       "stars": 0,
       "forks": 0,
-      "openIssues": 6,
+      "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 15,
+      "commitCount": 24,
       "contributors": [
         {
           "login": "lorenzhoyet",
           "url": "https://github.com/lorenzhoyet",
-          "contributions": 15
+          "contributions": 21
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 3
         }
       ],
       "quality": {
@@ -2130,7 +2199,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-10-23T13:57:18Z",
       "sourceCommit": null,
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": null,
       "license": null,
@@ -2172,7 +2241,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T19:29:00Z",
       "sourceCommit": "4c24661e720e9fb20215d0ee233727e811a2b50f",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.3.0",
         "date": "2026-06-13T08:48:09Z"
@@ -2223,7 +2292,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-10-21T14:18:43Z",
       "sourceCommit": "50d5aa61ce2f74e3b734de4f8396655ee76177b6",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "JavaScript",
       "license": "MIT",
@@ -2269,9 +2338,9 @@
       "caveat": "For logged-in customers only, and the multi-address checkout ignores points. A refund can leave a negative balance when the points it takes back were already spent.",
       "package": "mage-os/module-loyalty",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-05T18:41:34Z",
-      "sourceCommit": "8a868c9721a104fb916aa4a3ad98b1006c868aca",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-12T09:02:05Z",
+      "sourceCommit": "88fbdd8648d456d19b297a31acb46b6cbaf741a7",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.2.0",
         "date": "2026-11-28T16:44:37Z"
@@ -2280,14 +2349,19 @@
       "license": "OSL-3.0",
       "stars": 0,
       "forks": 0,
-      "openIssues": 5,
+      "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 7,
+      "commitCount": 16,
       "contributors": [
         {
           "login": "lorenzhoyet",
           "url": "https://github.com/lorenzhoyet",
-          "contributions": 7
+          "contributions": 13
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 3
         }
       ],
       "quality": {
@@ -2322,11 +2396,11 @@
       "archived": false,
       "sourceUpdatedAt": "2026-11-23T10:49:32Z",
       "sourceCommit": "c0a4e67c8c7888b485801efbcd63145b248e2b8f",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "MIT",
-      "stars": 8,
+      "stars": 9,
       "forks": 3,
       "openIssues": 1,
       "defaultBranch": "master",
@@ -2395,7 +2469,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T19:45:31Z",
       "sourceCommit": "aea6059e3b0334d53017588fce4502e26fac54c5",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "OSL-3.0",
@@ -2448,7 +2522,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-05-19T04:31:42Z",
       "sourceCommit": "82f1dedf22c41cdd6e1c91ea391aa852be4b41d6",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.1.0",
         "date": "2026-05-19T04:31:42Z"
@@ -2514,7 +2588,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-01T10:15:35Z",
       "sourceCommit": "1cc1e1f3265551a12bfb6f96307a1468169738b1",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "Python",
       "license": "OSL-3.0",
@@ -2567,7 +2641,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-01T09:57:47Z",
       "sourceCommit": "c7b06921e91c9ad6edb619b34cfbc0a6ce9723b5",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "OSL-3.0",
@@ -2620,7 +2694,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-08-11T14:13:24Z",
       "sourceCommit": null,
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": null,
       "license": null,
@@ -2662,7 +2736,7 @@
       "archived": false,
       "sourceUpdatedAt": "2025-12-04T16:18:33Z",
       "sourceCommit": "5d071ac7c9901144ac997845f3912aefcb8b8ebd",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": null,
@@ -2710,7 +2784,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:41:37Z",
       "sourceCommit": "9dedcc8cbb35f5804ff3061705acc5105c67f77d",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.0.0",
         "date": "2026-12-03T12:48:49Z"
@@ -2766,7 +2840,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:41:39Z",
       "sourceCommit": "13b8c41ffd279f669a0f16ef717fcd2cd3dd8a61",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.0",
         "date": "2026-08-31T15:56:11Z"
@@ -2822,7 +2896,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:41:42Z",
       "sourceCommit": "1f1be40b8c7f6acc3da9a5501226fc9db05cb4df",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.0",
         "date": "2026-09-01T05:50:39Z"
@@ -2876,9 +2950,9 @@
       "caveat": "Visitors who are not logged in are sent to the login page unless their group is allowed. Bundles are ordered from their product page, and Hyvä themes need a Tailwind rebuild after installing.",
       "package": "mage-os/module-quick-order",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-05T18:41:44Z",
-      "sourceCommit": "f7ce070b9374a582e93c5b20bb9fb419e9f19a09",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-12T08:49:10Z",
+      "sourceCommit": "8a2c93008f5113a74e44bdc59a836b37e78aeff9",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.3.0",
         "date": "2026-11-28T16:44:42Z"
@@ -2887,14 +2961,19 @@
       "license": "OSL-3.0",
       "stars": 0,
       "forks": 0,
-      "openIssues": 5,
+      "openIssues": 1,
       "defaultBranch": "main",
-      "commitCount": 13,
+      "commitCount": 17,
       "contributors": [
         {
           "login": "lorenzhoyet",
           "url": "https://github.com/lorenzhoyet",
-          "contributions": 13
+          "contributions": 14
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 3
         }
       ],
       "quality": {
@@ -2929,7 +3008,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-07T12:39:52Z",
       "sourceCommit": "dcaf75f9b00b916efac8981df065d4c7dfa5e8d7",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.0",
         "date": "2026-12-04T19:52:41Z"
@@ -2938,7 +3017,7 @@
       "license": "OSL-3.0",
       "stars": 0,
       "forks": 0,
-      "openIssues": 0,
+      "openIssues": 1,
       "defaultBranch": "main",
       "commitCount": 12,
       "contributors": [
@@ -2985,7 +3064,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-02-26T04:51:12Z",
       "sourceCommit": "1e268b312821a199f133bf75480c76d9c017c20e",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "MIT",
@@ -3038,7 +3117,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:09:02Z",
       "sourceCommit": "d839c88e5cbeb4046ca7df22698d062c8d24e204",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v0.4.0",
         "date": "2026-11-11T18:01:45Z"
@@ -3094,7 +3173,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T19:45:34Z",
       "sourceCommit": "c39f057a3aaa6d242ae86ac7feeac8ef8ac6c6ee",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": null,
@@ -3142,14 +3221,14 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-01T14:01:47Z",
       "sourceCommit": "8faa8821f2b3df92053c22247bc47035df3f9a0d",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v0.4.0",
         "date": "2026-12-01T14:02:05Z"
       },
       "language": "PHP",
       "license": "OSL-3.0",
-      "stars": 1,
+      "stars": 3,
       "forks": 0,
       "openIssues": 0,
       "defaultBranch": "main",
@@ -3193,7 +3272,7 @@
       "archived": false,
       "sourceUpdatedAt": "2025-11-02T10:14:29Z",
       "sourceCommit": "8d9011da395faf8415d555447c1472c3b485bf2e",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "MIT",
@@ -3246,7 +3325,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:41:47Z",
       "sourceCommit": "411d7fed6f85ec9f8c945424f3aa931fef3dd10b",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "OSL-3.0",
@@ -3294,7 +3373,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:41:49Z",
       "sourceCommit": "d639d16c09f3a735de84cfb2dd45a0b639706136",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "OSL-3.0",
@@ -3342,7 +3421,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-12-05T18:41:51Z",
       "sourceCommit": "bbc6f3d485f1f3491406a26acc2d6977825066f7",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": "OSL-3.0",
@@ -3390,7 +3469,7 @@
       "archived": false,
       "sourceUpdatedAt": "2025-11-05T14:15:12Z",
       "sourceCommit": "01c3c200e7e07dcd86a4361f90f7f9c0bc139b45",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "HTML",
       "license": "MIT",
@@ -3443,7 +3522,7 @@
       "archived": false,
       "sourceUpdatedAt": "2025-10-24T12:56:26Z",
       "sourceCommit": "c77eeb6147d761283848c74560b2810c108295fe",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "HTML",
       "license": "MIT",
@@ -3491,7 +3570,7 @@
       "archived": false,
       "sourceUpdatedAt": "2025-10-24T12:58:22Z",
       "sourceCommit": "be8690a78986b9ce1420338aa805985a752eb3c2",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "HTML",
       "license": "MIT",
@@ -3539,7 +3618,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-09-15T09:59:58Z",
       "sourceCommit": "ffe08061cae00ea737ebde9302b7971b2d197d6a",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "2.2.0",
         "date": "2026-09-15T10:00:22Z"
@@ -3600,14 +3679,14 @@
       "archived": false,
       "sourceUpdatedAt": "2026-10-21T21:19:14Z",
       "sourceCommit": "65b38751f921388905c7dfa7e88b35bd0359cc79",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.0.6",
         "date": "2026-10-21T21:19:15Z"
       },
       "language": "PHP",
       "license": "OSL-3.0",
-      "stars": 3,
+      "stars": 4,
       "forks": 2,
       "openIssues": 0,
       "defaultBranch": "main",
@@ -3656,7 +3735,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-10-21T21:25:34Z",
       "sourceCommit": "273f368f3769632cc70cfc41983b6ea6153156d9",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.0.4",
         "date": "2026-10-21T21:25:34Z"
@@ -3707,7 +3786,7 @@
       "archived": false,
       "sourceUpdatedAt": "2025-11-21T12:38:58Z",
       "sourceCommit": "edac494ecb5734baaf6c07aacaa84a213750f39c",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": null,
       "license": null,
@@ -3755,7 +3834,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-10-26T03:03:17Z",
       "sourceCommit": null,
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": null,
       "license": null,
@@ -3797,7 +3876,7 @@
       "archived": false,
       "sourceUpdatedAt": "2025-11-02T10:25:43Z",
       "sourceCommit": "e21d8602c3b0e7ba0f98d3ed7617ed22dd778cc1",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "Less",
       "license": "MIT",
@@ -3850,7 +3929,7 @@
       "archived": true,
       "sourceUpdatedAt": "2025-08-13T09:45:00Z",
       "sourceCommit": "890c79fc3b42e1a2a0151037639a9ab483d0d9b5",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "PHP",
       "license": null,
@@ -3908,7 +3987,7 @@
       "archived": false,
       "sourceUpdatedAt": "2026-06-14T13:01:29Z",
       "sourceCommit": "207df1496a111bec6e47e9246be45041936c2692",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": null,
       "license": "MIT",
@@ -3925,16 +4004,16 @@
         }
       ],
       "quality": {
-        "score": 3,
+        "score": 2,
         "total": 6,
-        "label": "Developing",
+        "label": "Experimental",
         "signals": {
           "documentation": true,
           "installable": true,
           "release": false,
           "tests": false,
           "automation": false,
-          "recentActivity": true
+          "recentActivity": false
         }
       }
     }
@@ -3959,9 +4038,9 @@
       "caveat": null,
       "package": "mage-os/module-extension-directory",
       "archived": false,
-      "sourceUpdatedAt": "2026-10-29T17:17:04Z",
-      "sourceCommit": "7e0b69d91aa7d95a0179eaa67753012885609782",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:34:25Z",
+      "sourceCommit": "431b927974ab71afee66705ad4b579a4b2790b8c",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.1.0",
         "date": "2026-10-29T17:17:05Z"
@@ -3972,7 +4051,7 @@
       "forks": 2,
       "openIssues": 3,
       "defaultBranch": "main",
-      "commitCount": 99,
+      "commitCount": 101,
       "contributors": [
         {
           "login": "rhoerr",
@@ -3987,7 +4066,7 @@
         {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
-          "contributions": 2
+          "contributions": 4
         }
       ],
       "quality": {
@@ -4023,9 +4102,9 @@
       "caveat": null,
       "package": null,
       "archived": false,
-      "sourceUpdatedAt": "2026-12-01T16:12:00Z",
-      "sourceCommit": "942eb0aa2ba05f8bbf94555e650da4be8689e673",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:31:32Z",
+      "sourceCommit": "5467933bf30a02ae689cfb2442e6eec143f809bc",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "0.2.0",
         "date": "2026-11-10T15:07:53Z"
@@ -4036,7 +4115,7 @@
       "forks": 1,
       "openIssues": 1,
       "defaultBranch": "main",
-      "commitCount": 62,
+      "commitCount": 63,
       "contributors": [
         {
           "login": "michielgerritsen",
@@ -4046,7 +4125,7 @@
         {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
-          "contributions": 2
+          "contributions": 3
         },
         {
           "login": "marcelmtz",
@@ -4093,17 +4172,17 @@
       "caveat": null,
       "package": "migrate-m2-to-mageos",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-01T22:51:47Z",
-      "sourceCommit": "b1f116ae7db3bffd9bc02fe955e6b72f82773ca3",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T20:23:33Z",
+      "sourceCommit": "b5e80ca118bc0e60af1e8613dc8fbd0c9d0084a6",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": null,
       "language": "Shell",
       "license": null,
       "stars": 4,
       "forks": 2,
-      "openIssues": 0,
+      "openIssues": 3,
       "defaultBranch": "main",
-      "commitCount": 34,
+      "commitCount": 35,
       "contributors": [
         {
           "login": "michielgerritsen",
@@ -4111,13 +4190,13 @@
           "contributions": 24
         },
         {
-          "login": "rhoerr",
-          "url": "https://github.com/rhoerr",
-          "contributions": 2
-        },
-        {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
+          "contributions": 3
+        },
+        {
+          "login": "rhoerr",
+          "url": "https://github.com/rhoerr",
           "contributions": 2
         },
         {
@@ -4159,9 +4238,9 @@
       "caveat": "Continues the open-source KiwiCommerce Admin Activity extension; page-visit logging is optional.",
       "package": "mage-os/module-admin-activity-log",
       "archived": false,
-      "sourceUpdatedAt": "2026-10-29T16:07:12Z",
-      "sourceCommit": "888e3111ce9338a637cc875f43215a5194056b93",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:33:59Z",
+      "sourceCommit": "5a38084233f5e1ea83ae9caddd9a4d5f34d0c2c1",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "2.0.4",
         "date": "2026-10-29T16:07:13Z"
@@ -4170,9 +4249,9 @@
       "license": null,
       "stars": 31,
       "forks": 12,
-      "openIssues": 3,
+      "openIssues": 4,
       "defaultBranch": "main",
-      "commitCount": 164,
+      "commitCount": 166,
       "contributors": [
         {
           "login": "rhoerr",
@@ -4185,14 +4264,14 @@
           "contributions": 26
         },
         {
+          "login": "mage-os-ci",
+          "url": "https://github.com/mage-os-ci",
+          "contributions": 6
+        },
+        {
           "login": "lucafuser",
           "url": "https://github.com/lucafuser",
           "contributions": 5
-        },
-        {
-          "login": "mage-os-ci",
-          "url": "https://github.com/mage-os-ci",
-          "contributions": 4
         },
         {
           "login": "marcelmtz",
@@ -4268,9 +4347,9 @@
       "caveat": "Included in Mage-OS 4.0 with every feature off by default.",
       "package": "mage-os/module-aeo",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-06T10:31:15Z",
-      "sourceCommit": "f5299df002f0a065d12dae0f7eacdd0f3499e79b",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:31:52Z",
+      "sourceCommit": "c261e8b1a1bcbdfc94daf0dfc586310e61601b60",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.1.2",
         "date": "2026-10-29T08:27:26Z"
@@ -4278,10 +4357,10 @@
       "language": "PHP",
       "license": "OSL-3.0",
       "stars": 1,
-      "forks": 3,
-      "openIssues": 2,
+      "forks": 4,
+      "openIssues": 10,
       "defaultBranch": "main",
-      "commitCount": 34,
+      "commitCount": 36,
       "contributors": [
         {
           "login": "Sental",
@@ -4289,14 +4368,14 @@
           "contributions": 29
         },
         {
+          "login": "mage-os-ci",
+          "url": "https://github.com/mage-os-ci",
+          "contributions": 4
+        },
+        {
           "login": "damienwebdev",
           "url": "https://github.com/damienwebdev",
           "contributions": 3
-        },
-        {
-          "login": "mage-os-ci",
-          "url": "https://github.com/mage-os-ci",
-          "contributions": 2
         }
       ],
       "quality": {
@@ -4332,9 +4411,9 @@
       "caveat": null,
       "package": "mage-os/module-ai-base",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-07T07:02:35Z",
-      "sourceCommit": "4af1e436711eeb67569b0d16c18ea9214ea11fff",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:33:56Z",
+      "sourceCommit": "cc9b14a4f341dadf0f64295b228e221d3a4d5459",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.1.0",
         "date": "2026-10-27T12:01:08Z"
@@ -4343,14 +4422,14 @@
       "license": null,
       "stars": 10,
       "forks": 10,
-      "openIssues": 7,
+      "openIssues": 6,
       "defaultBranch": "main",
-      "commitCount": 145,
+      "commitCount": 151,
       "contributors": [
         {
           "login": "michielgerritsen",
           "url": "https://github.com/michielgerritsen",
-          "contributions": 109
+          "contributions": 111
         },
         {
           "login": "rhoerr",
@@ -4368,6 +4447,16 @@
           "contributions": 5
         },
         {
+          "login": "mage-os-ci",
+          "url": "https://github.com/mage-os-ci",
+          "contributions": 5
+        },
+        {
+          "login": "DavidLambauer",
+          "url": "https://github.com/DavidLambauer",
+          "contributions": 2
+        },
+        {
           "login": "JeroenBoersma",
           "url": "https://github.com/JeroenBoersma",
           "contributions": 2
@@ -4378,18 +4467,8 @@
           "contributions": 2
         },
         {
-          "login": "mage-os-ci",
-          "url": "https://github.com/mage-os-ci",
-          "contributions": 2
-        },
-        {
           "login": "cmuench",
           "url": "https://github.com/cmuench",
-          "contributions": 1
-        },
-        {
-          "login": "DavidLambauer",
-          "url": "https://github.com/DavidLambauer",
           "contributions": 1
         },
         {
@@ -4431,9 +4510,9 @@
       "caveat": "Duplicate CMS pages and blocks before translation, because translated content replaces the original when saved.",
       "package": "mage-os/module-automatic-translation",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-03T13:09:50Z",
-      "sourceCommit": "c9838da3033bcfcb4b42fe6138948a78e569c589",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:34:32Z",
+      "sourceCommit": "489bd336ad09a13b09aa09542b3f2093ddc8eb43",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "2.4.3",
         "date": "2026-12-03T13:09:51Z"
@@ -4442,9 +4521,9 @@
       "license": "MIT",
       "stars": 33,
       "forks": 19,
-      "openIssues": 8,
+      "openIssues": 17,
       "defaultBranch": "main",
-      "commitCount": 120,
+      "commitCount": 122,
       "contributors": [
         {
           "login": "SamueleMartini",
@@ -4459,7 +4538,7 @@
         {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
-          "contributions": 7
+          "contributions": 9
         },
         {
           "login": "gianporta",
@@ -4540,9 +4619,9 @@
       "caveat": null,
       "package": "mage-os/module-faq",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-06T16:28:49Z",
-      "sourceCommit": "8663b2c94c26a880dd52be2219f548985095a140",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:34:12Z",
+      "sourceCommit": "47a0d65a3c83f5ab979b3f60e3102a2fb76c09b8",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.1.0",
         "date": "2026-10-12T06:56:27Z"
@@ -4553,7 +4632,7 @@
       "forks": 2,
       "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 19,
+      "commitCount": 21,
       "contributors": [
         {
           "login": "Sental",
@@ -4561,14 +4640,14 @@
           "contributions": 14
         },
         {
+          "login": "mage-os-ci",
+          "url": "https://github.com/mage-os-ci",
+          "contributions": 4
+        },
+        {
           "login": "damienwebdev",
           "url": "https://github.com/damienwebdev",
           "contributions": 3
-        },
-        {
-          "login": "mage-os-ci",
-          "url": "https://github.com/mage-os-ci",
-          "contributions": 2
         }
       ],
       "quality": {
@@ -4604,9 +4683,9 @@
       "caveat": "Deleting uncompensated reservations can create stock inconsistencies; the mass-delete action is disabled by default.",
       "package": "mage-os/module-inventory-reservations-grid",
       "archived": false,
-      "sourceUpdatedAt": "2026-08-10T13:35:13Z",
-      "sourceCommit": "81b8d62b06743b0ae259c4a8870f0d8eb60587a2",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:32:21Z",
+      "sourceCommit": "945c18f1f55d5862d8dd6aa1484d7a159b4b2ee6",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.5",
         "date": "2026-05-09T03:32:25Z"
@@ -4617,12 +4696,12 @@
       "forks": 8,
       "openIssues": 2,
       "defaultBranch": "main",
-      "commitCount": 19,
+      "commitCount": 21,
       "contributors": [
         {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
-          "contributions": 6
+          "contributions": 8
         },
         {
           "login": "rhoerr",
@@ -4703,9 +4782,9 @@
       "caveat": "Replaced by SEO & Structured Data (mage-os/module-seo) in Mage-OS 4.0, which imports its settings; the two cannot be installed together.",
       "package": "mage-os/module-meta-robots-tag",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-03T13:47:24Z",
-      "sourceCommit": "cb713d595912e86e14b38434f4b2075e39f8188c",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:32:26Z",
+      "sourceCommit": "e056caf9cb95683364ba63fe7f1f35d207c4e8c8",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.2.2",
         "date": "2026-12-03T13:47:24Z"
@@ -4713,20 +4792,20 @@
       "language": "PHP",
       "license": "MIT",
       "stars": 12,
-      "forks": 4,
-      "openIssues": 2,
+      "forks": 5,
+      "openIssues": 4,
       "defaultBranch": "main",
-      "commitCount": 17,
+      "commitCount": 19,
       "contributors": [
+        {
+          "login": "mage-os-ci",
+          "url": "https://github.com/mage-os-ci",
+          "contributions": 8
+        },
         {
           "login": "SamueleMartini",
           "url": "https://github.com/SamueleMartini",
           "contributions": 7
-        },
-        {
-          "login": "mage-os-ci",
-          "url": "https://github.com/mage-os-ci",
-          "contributions": 6
         },
         {
           "login": "rhoerr",
@@ -4777,9 +4856,9 @@
       "caveat": null,
       "package": "mage-os/module-page-builder-widget",
       "archived": false,
-      "sourceUpdatedAt": "2026-08-10T13:34:25Z",
-      "sourceCommit": "383879bde4440982110a9df5498aeb6bb691534e",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T18:49:24Z",
+      "sourceCommit": "59e1a15cde958577a80dda2009dea31aaf52b4f6",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.5.0",
         "date": "2026-05-15T00:45:13Z"
@@ -4787,10 +4866,10 @@
       "language": "HTML",
       "license": "MIT",
       "stars": 31,
-      "forks": 12,
-      "openIssues": 10,
+      "forks": 11,
+      "openIssues": 12,
       "defaultBranch": "master",
-      "commitCount": 46,
+      "commitCount": 48,
       "contributors": [
         {
           "login": "dadolun95",
@@ -4798,14 +4877,14 @@
           "contributions": 26
         },
         {
+          "login": "mage-os-ci",
+          "url": "https://github.com/mage-os-ci",
+          "contributions": 8
+        },
+        {
           "login": "rhoerr",
           "url": "https://github.com/rhoerr",
           "contributions": 7
-        },
-        {
-          "login": "mage-os-ci",
-          "url": "https://github.com/mage-os-ci",
-          "contributions": 6
         },
         {
           "login": "SamueleMartini",
@@ -4861,9 +4940,9 @@
       "caveat": null,
       "package": "mage-os/module-page-builder-template-import-export",
       "archived": false,
-      "sourceUpdatedAt": "2026-10-27T03:22:06Z",
-      "sourceCommit": "e5887b41568e2f7e1a229d6f8aa507d53140b8a5",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:32:32Z",
+      "sourceCommit": "cbf4dc16369da6b587abbe270d1c63c55b5db6dc",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.9.1",
         "date": "2026-10-27T03:22:07Z"
@@ -4871,10 +4950,10 @@
       "language": "PHP",
       "license": "MIT",
       "stars": 20,
-      "forks": 7,
+      "forks": 5,
       "openIssues": 9,
       "defaultBranch": "master",
-      "commitCount": 84,
+      "commitCount": 86,
       "contributors": [
         {
           "login": "dadolun95",
@@ -4889,7 +4968,7 @@
         {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
-          "contributions": 6
+          "contributions": 8
         },
         {
           "login": "lucafuser",
@@ -4940,9 +5019,9 @@
       "caveat": "Included in Mage-OS 4.0; customer passkey login is off by default.",
       "package": "mage-os/module-passkey-auth",
       "archived": false,
-      "sourceUpdatedAt": "2026-11-10T03:42:23Z",
-      "sourceCommit": "88bfd35febc71b2fbed0bc4ab0bab2465234f75e",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:33:44Z",
+      "sourceCommit": "8bbd4f044e5adcaa77e5bb8e84e881e2bcc0768d",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.0.2",
         "date": "2026-10-26T01:05:37Z"
@@ -4951,9 +5030,9 @@
       "license": "OSL-3.0",
       "stars": 15,
       "forks": 8,
-      "openIssues": 5,
+      "openIssues": 11,
       "defaultBranch": "main",
-      "commitCount": 99,
+      "commitCount": 101,
       "contributors": [
         {
           "login": "rhoerr",
@@ -4966,13 +5045,13 @@
           "contributions": 8
         },
         {
-          "login": "brosenberger",
-          "url": "https://github.com/brosenberger",
-          "contributions": 2
-        },
-        {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
+          "contributions": 4
+        },
+        {
+          "login": "brosenberger",
+          "url": "https://github.com/brosenberger",
           "contributions": 2
         },
         {
@@ -5014,9 +5093,9 @@
       "caveat": null,
       "package": "mage-os/module-rma",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-03T13:10:13Z",
-      "sourceCommit": "07d40db486cc03dc35bfcefda9163d57964803fc",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:30:56Z",
+      "sourceCommit": "90bceb1bab022b625c94ee8f249a27c9445e7a4b",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "2.6.2",
         "date": "2026-12-03T13:10:13Z"
@@ -5027,7 +5106,7 @@
       "forks": 15,
       "openIssues": 14,
       "defaultBranch": "main",
-      "commitCount": 88,
+      "commitCount": 90,
       "contributors": [
         {
           "login": "SamueleMartini",
@@ -5040,13 +5119,13 @@
           "contributions": 6
         },
         {
-          "login": "rhoerr",
-          "url": "https://github.com/rhoerr",
-          "contributions": 4
-        },
-        {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
+          "contributions": 6
+        },
+        {
+          "login": "rhoerr",
+          "url": "https://github.com/rhoerr",
           "contributions": 4
         },
         {
@@ -5113,9 +5192,9 @@
       "caveat": "Included in Mage-OS 4.0, where it replaces Meta Robots Tag and conflicts with Hreflang; both modules' settings can be imported.",
       "package": "mage-os/module-seo",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-06T10:43:41Z",
-      "sourceCommit": "5459d3516ce0b123ea4a4a82ceb1cdf125edcfc3",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:31:54Z",
+      "sourceCommit": "6f645630c8eae71c6d3163fd4655a007fdbcf85c",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "2.2.1",
         "date": "2026-10-29T08:31:10Z"
@@ -5123,10 +5202,10 @@
       "language": "PHP",
       "license": "OSL-3.0",
       "stars": 9,
-      "forks": 6,
-      "openIssues": 9,
+      "forks": 7,
+      "openIssues": 15,
       "defaultBranch": "main",
-      "commitCount": 236,
+      "commitCount": 238,
       "contributors": [
         {
           "login": "Sental",
@@ -5139,6 +5218,11 @@
           "contributions": 9
         },
         {
+          "login": "mage-os-ci",
+          "url": "https://github.com/mage-os-ci",
+          "contributions": 4
+        },
+        {
           "login": "avstaylime",
           "url": "https://github.com/avstaylime",
           "contributions": 4
@@ -5147,11 +5231,6 @@
           "login": "rhoerr",
           "url": "https://github.com/rhoerr",
           "contributions": 3
-        },
-        {
-          "login": "mage-os-ci",
-          "url": "https://github.com/mage-os-ci",
-          "contributions": 2
         }
       ],
       "quality": {
@@ -5187,9 +5266,9 @@
       "caveat": "The OpenAI preset is in beta and does not yet match OpenAI’s current feed specification; validate a sample before relying on it.",
       "package": "mage-os/module-shopping-feed",
       "archived": false,
-      "sourceUpdatedAt": "2026-12-06T03:27:25Z",
-      "sourceCommit": "f2654ba1aafe80b6facb06075d6ee5844a081afe",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:31:01Z",
+      "sourceCommit": "3146b4ff859a26e9f95e9c4bc1458ca4e95fe7d4",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "v1.2.5",
         "date": "2026-10-22T05:12:06Z"
@@ -5197,24 +5276,34 @@
       "language": "PHP",
       "license": "OSL-3.0",
       "stars": 18,
-      "forks": 3,
+      "forks": 4,
       "openIssues": 3,
       "defaultBranch": "main",
-      "commitCount": 71,
+      "commitCount": 86,
       "contributors": [
         {
           "login": "mattmacrocket",
           "url": "https://github.com/mattmacrocket",
-          "contributions": 68
+          "contributions": 74
         },
         {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
+          "contributions": 4
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
           "contributions": 2
         },
         {
           "login": "DavidLambauer",
           "url": "https://github.com/DavidLambauer",
+          "contributions": 1
+        },
+        {
+          "login": "gabriel3iri",
+          "url": "https://github.com/gabriel3iri",
           "contributions": 1
         }
       ],
@@ -5251,9 +5340,9 @@
       "caveat": null,
       "package": "mage-os/module-theme-adminhtml-switcher",
       "archived": false,
-      "sourceUpdatedAt": "2026-08-10T13:36:30Z",
-      "sourceCommit": "768e343c3041d7fec413ba216b06dca658c0b4f6",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T16:31:36Z",
+      "sourceCommit": "2c700c01f139e1a97f6310933d69c46e80ff3228",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "1.2.1",
         "date": "2026-05-01T02:30:12Z"
@@ -5264,12 +5353,12 @@
       "forks": 10,
       "openIssues": 2,
       "defaultBranch": "main",
-      "commitCount": 19,
+      "commitCount": 21,
       "contributors": [
         {
           "login": "mage-os-ci",
           "url": "https://github.com/mage-os-ci",
-          "contributions": 6
+          "contributions": 8
         },
         {
           "login": "artKozynets",
@@ -5340,20 +5429,20 @@
       "caveat": "Back/forward cache support may require extra Varnish or Fastly configuration; prerendering can affect analytics and dynamic UI.",
       "package": "mage-os/module-theme-optimization",
       "archived": false,
-      "sourceUpdatedAt": "2026-10-27T02:52:51Z",
-      "sourceCommit": "6cedde1f2d3e83c5d54b826db4fee78456b934da",
-      "dataCheckedAt": "2026-12-07T18:29:53.018Z",
+      "sourceUpdatedAt": "2026-12-14T18:41:48Z",
+      "sourceCommit": "c6bc0bf07613b5aded51069ea8f56b5fcfd9abed",
+      "dataCheckedAt": "2026-12-15T00:35:18.046Z",
       "latestRelease": {
         "tag": "2.4.0",
         "date": "2026-10-27T02:52:51Z"
       },
       "language": "PHP",
       "license": "OSL-3.0",
-      "stars": 42,
+      "stars": 43,
       "forks": 10,
-      "openIssues": 2,
+      "openIssues": 0,
       "defaultBranch": "main",
-      "commitCount": 42,
+      "commitCount": 45,
       "contributors": [
         {
           "login": "rhoerr",
@@ -5361,19 +5450,24 @@
           "contributions": 21
         },
         {
+          "login": "mage-os-ci",
+          "url": "https://github.com/mage-os-ci",
+          "contributions": 9
+        },
+        {
           "login": "GrimLink",
           "url": "https://github.com/GrimLink",
           "contributions": 8
         },
         {
-          "login": "mage-os-ci",
-          "url": "https://github.com/mage-os-ci",
-          "contributions": 7
-        },
-        {
           "login": "JaJuMa",
           "url": "https://github.com/JaJuMa",
           "contributions": 4
+        },
+        {
+          "login": "damienwebdev",
+          "url": "https://github.com/damienwebdev",
+          "contributions": 1
         },
         {
           "login": "5mehulhelp5",
